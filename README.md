@@ -2,8 +2,8 @@
 
 Watch flight routes and get alerted when prices drop. It's built to work within a **tight flight-API quota** (~100 calls/month).
 
-> Status: v1 skeleton. Fake provider, scheduler, alerts, API and tests work end to end.
-> Next: Duffel test provider, Telegram alerts, dashboard. See [docs/DESIGN.md](docs/DESIGN.md).
+> Status: fake and SerpApi (Google Flights) providers, scheduler, alerts, API and tests work end to end.
+> Next: Telegram alerts, dashboard. See [docs/DESIGN.md](docs/DESIGN.md).
 
 ## Highlights
 - **Shared route queries**: users watching the same flight share one API call.
@@ -22,6 +22,9 @@ pytest -q
 uvicorn app.api:app --reload            # API at http://localhost:8000/docs
 python -m app.run_worker                # worker loop (fake provider by default)
 ```
+
+For real prices, copy `.env.example` to `.env`, add `SERPAPI_API_KEY`, and set `FLIGHT_PROVIDER=serpapi`.
+Set `MONTHLY_API_BUDGET` to your plan's monthly search limit.
 
 Create a watch (threshold in paise: 400000 = ₹4,000):
 ```bash

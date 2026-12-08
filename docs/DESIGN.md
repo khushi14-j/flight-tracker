@@ -24,7 +24,7 @@ FastAPI (watches, history) ──► DB (SQLite dev / Postgres prod)
                                    ▲
 worker loop ─► pick due route_query (FOR UPDATE SKIP LOCKED)
            ─► budget check (atomic UPDATE ... WHERE calls_used < budget)
-           ─► FlightProvider.search()   [fake | duffel-test | real]
+           ─► FlightProvider.search()   [fake | serpapi (Google Flights)]
            ─► validate offers → store cheapest PricePoint
            ─► evaluate watches → insert Alert(status=pending)   (same transaction)
            ─► reschedule next_check_at (closer departure → more frequent)
@@ -62,6 +62,8 @@ api_usage     (id, provider, month, calls_used) UNIQUE (provider, month)
 |---|---|
 | Provider timeout / 5xx | `consecutive_failures++`, backoff 15m·2ⁿ (max 24h) |
 | Provider 429 | Same backoff; budget call still counted (conservative) |
+| "No results" from provider | Treated as a valid empty answer, not a failure (no backoff) |
+| Result missing a price | Skipped by the parser (seen in real SerpApi data) |
 | Garbage price | Rejected by plausibility check, logged |
 | Budget exhausted | Skip call, recheck in 6h; dashboard shows usage |
 | Two workers grab the same route | `SKIP LOCKED` (Postgres) prevents it |
@@ -76,9 +78,9 @@ api_usage     (id, provider, month, calls_used) UNIQUE (provider, month)
 
 ## Roadmap
 1. ✅ Skeleton: models, fake provider, scheduler, alerts, API, tests
-2. Duffel test-mode provider
+2. ✅ SerpApi (Google Flights) provider. Duffel was dropped: it needs a company registered in a supported country, and India isn't one
 3. Telegram notifier
 4. Next.js dashboard with price chart
-5. Real provider and start collecting data (do this early because history can't be backfilled)
+5. Start collecting real data (do this early because history can't be backfilled)
 6. Deal score, then buy-or-wait model; natural-language watch creation with an LLM
 7. Deploy (Fly.io/Render + managed Postgres), metrics, README numbers

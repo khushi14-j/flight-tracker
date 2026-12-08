@@ -1,0 +1,2531 @@
+{
+ "search_metadata": {
+  "id": "6b1846280ef3302bfa033510",
+  "status": "Success",
+  "json_endpoint": "https://serpapi.com/searches/d_VNQzb6sUIakYSzA5v1zMElFnBf2ULzPgHN1Iakks4/6b1846280ef3302bfa033510.json",
+  "markdown_endpoint": "https://serpapi.com/searches/d_VNQzb6sUIakYSzA5v1zMElFnBf2ULzPgHN1Iakks4/6b1846280ef3302bfa033510.md",
+  "created_at": "2026-12-08 18:02:16 UTC",
+  "processed_at": "2026-12-08 18:02:16 UTC",
+  "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=INR&tfs=CBwQAhoeEgoyMDI3LTAxLTA3agcIARIDREVMcgcIARIDQk9NQAFIAXABmAEC&tfu=EgIIAQ",
+  "raw_html_file": "https://serpapi.com/searches/d_VNQzb6sUIakYSzA5v1zMElFnBf2ULzPgHN1Iakks4/6b1846280ef3302bfa033510.html",
+  "prettify_html_file": "https://serpapi.com/searches/d_VNQzb6sUIakYSzA5v1zMElFnBf2ULzPgHN1Iakks4/6b1846280ef3302bfa033510.prettify",
+  "total_time_taken": 4.62
+ },
+ "search_parameters": {
+  "engine": "google_flights",
+  "hl": "en",
+  "gl": "us",
+  "type": "2",
+  "departure_id": "DEL",
+  "arrival_id": "BOM",
+  "outbound_date": "2027-01-07",
+  "travel_class": 1,
+  "adults": 1,
+  "currency": "INR"
+ },
+ "best_flights": [
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 14:10"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 16:25"
+     },
+     "duration": 135,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+     "travel_class": "Economy",
+     "flight_number": "6E 6022",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 82 kg"
+     ]
+    }
+   ],
+   "total_duration": 135,
+   "carbon_emissions": {
+    "this_flight": 83000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -17
+   },
+   "price": 6061,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1kyUlRZd01qSWFDZ2l0THhBQUdnTkpUbEk0SEhDT013PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIjZFIiwiNjAyMiJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 21:45"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-08 00:10"
+     },
+     "duration": 145,
+     "airplane": "Boeing 737MAX 8 Passenger",
+     "airline": "Akasa Air",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QP.png",
+     "travel_class": "Economy",
+     "flight_number": "QP 1116",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "In-seat USB outlet",
+      "Carbon emissions estimate: 80 kg"
+     ],
+     "often_delayed_by_over_30_min": true
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 81000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -19
+   },
+   "price": 6386,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QP.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pSVURFeE1UWWFDZ2p5TVJBQUdnTkpUbEk0SEhEdE5RPT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIlFQIiwiMTExNiJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 15:30"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 17:45"
+     },
+     "duration": 135,
+     "airplane": "Airbus A350",
+     "airline": "Air India",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+     "travel_class": "Economy",
+     "flight_number": "AI 2933",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 94 kg"
+     ]
+    }
+   ],
+   "total_duration": 135,
+   "carbon_emissions": {
+    "this_flight": 95000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -5
+   },
+   "price": 6525,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pCU1RJNU16TWFDZ2o5TWhBQUdnTkpUbEk0SEhDRE53PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIkFJIiwiMjkzMyJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 19:20"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 21:40"
+     },
+     "duration": 140,
+     "airplane": "Boeing 737",
+     "airline": "SpiceJet",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/SG.png",
+     "travel_class": "Economy",
+     "flight_number": "SG 612",
+     "legroom": "29 in",
+     "extensions": [
+      "Below average legroom (29 in)",
+      "Stream media to your device",
+      "Carbon emissions estimate: 97 kg"
+     ],
+     "often_delayed_by_over_30_min": true
+    }
+   ],
+   "total_duration": 140,
+   "carbon_emissions": {
+    "this_flight": 97000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -3
+   },
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/SG.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1ZUUnpZeE1qZ2MiLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIlNHIiwiNjEyIl1dXQ=="
+  }
+ ],
+ "other_flights": [
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 03:30"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 05:55"
+     },
+     "duration": 145,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+     "travel_class": "Economy",
+     "flight_number": "6E 353",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 82 kg"
+     ],
+     "overnight": true
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 83000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -17
+   },
+   "price": 6061,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1UyUlRNMU14b0tDSzB2RUFBYUEwbE9VamdjY0k0eiIsW1siREVMIiwiMjAyNy0wMS0wNyIsIkJPTSIsbnVsbCwiNkUiLCIzNTMiXV1d"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 05:00"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 07:25"
+     },
+     "duration": 145,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+     "travel_class": "Economy",
+     "flight_number": "6E 449",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 82 kg"
+     ]
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 83000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -17
+   },
+   "price": 6061,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1UyUlRRME9Sb0tDSzB2RUFBYUEwbE9VamdjY0k0eiIsW1siREVMIiwiMjAyNy0wMS0wNyIsIkJPTSIsbnVsbCwiNkUiLCI0NDkiXV1d"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 10:15"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 12:40"
+     },
+     "duration": 145,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+     "travel_class": "Economy",
+     "flight_number": "6E 6328",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 82 kg"
+     ]
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 83000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -17
+   },
+   "price": 6061,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1kyUlRZek1qZ2FDZ2l0THhBQUdnTkpUbEk0SEhDT013PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIjZFIiwiNjMyOCJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 11:00"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 13:25"
+     },
+     "duration": 145,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+     "travel_class": "Economy",
+     "flight_number": "6E 6047",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 82 kg"
+     ]
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 83000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -17
+   },
+   "price": 6061,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1kyUlRZd05EY2FDZ2l0THhBQUdnTkpUbEk0SEhDT013PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIjZFIiwiNjA0NyJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 11:45"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 14:10"
+     },
+     "duration": 145,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+     "travel_class": "Economy",
+     "flight_number": "6E 6051",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 82 kg"
+     ]
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 83000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -17
+   },
+   "price": 6061,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1kyUlRZd05URWFDZ2l0THhBQUdnTkpUbEk0SEhDT013PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIjZFIiwiNjA1MSJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 13:15"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 15:45"
+     },
+     "duration": 150,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+     "travel_class": "Economy",
+     "flight_number": "6E 324",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 82 kg"
+     ]
+    }
+   ],
+   "total_duration": 150,
+   "carbon_emissions": {
+    "this_flight": 83000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -17
+   },
+   "price": 6061,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1UyUlRNeU5Cb0tDSzB2RUFBYUEwbE9VamdjY0k0eiIsW1siREVMIiwiMjAyNy0wMS0wNyIsIkJPTSIsbnVsbCwiNkUiLCIzMjQiXV1d"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 14:45"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 17:20"
+     },
+     "duration": 155,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+     "travel_class": "Economy",
+     "flight_number": "6E 6318",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 82 kg"
+     ]
+    }
+   ],
+   "total_duration": 155,
+   "carbon_emissions": {
+    "this_flight": 83000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -17
+   },
+   "price": 6061,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1kyUlRZek1UZ2FDZ2l0THhBQUdnTkpUbEk0SEhDT013PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIjZFIiwiNjMxOCJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 15:30"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 18:10"
+     },
+     "duration": 160,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+     "travel_class": "Economy",
+     "flight_number": "6E 864",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 82 kg"
+     ]
+    }
+   ],
+   "total_duration": 160,
+   "carbon_emissions": {
+    "this_flight": 83000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -17
+   },
+   "price": 6061,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1UyUlRnMk5Cb0tDSzB2RUFBYUEwbE9VamdjY0k0eiIsW1siREVMIiwiMjAyNy0wMS0wNyIsIkJPTSIsbnVsbCwiNkUiLCI4NjQiXV1d"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 16:15"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 18:40"
+     },
+     "duration": 145,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+     "travel_class": "Economy",
+     "flight_number": "6E 327",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 82 kg"
+     ]
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 83000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -17
+   },
+   "price": 6061,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1UyUlRNeU54b0tDSzB2RUFBYUEwbE9VamdjY0k0eiIsW1siREVMIiwiMjAyNy0wMS0wNyIsIkJPTSIsbnVsbCwiNkUiLCIzMjciXV1d"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 17:00"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 19:25"
+     },
+     "duration": 145,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+     "travel_class": "Economy",
+     "flight_number": "6E 6706",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 82 kg"
+     ],
+     "often_delayed_by_over_30_min": true
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 83000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -17
+   },
+   "price": 6061,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1kyUlRZM01EWWFDZ2l0THhBQUdnTkpUbEk0SEhDT013PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIjZFIiwiNjcwNiJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 22:00"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-08 00:25"
+     },
+     "duration": 145,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+     "travel_class": "Economy",
+     "flight_number": "6E 395",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 82 kg"
+     ],
+     "often_delayed_by_over_30_min": true
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 83000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -17
+   },
+   "price": 6061,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1UyUlRNNU5Sb0tDSzB2RUFBYUEwbE9VamdjY0k0eiIsW1siREVMIiwiMjAyNy0wMS0wNyIsIkJPTSIsbnVsbCwiNkUiLCIzOTUiXV1d"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 23:00"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-08 01:25"
+     },
+     "duration": 145,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+     "travel_class": "Economy",
+     "flight_number": "6E 6114",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 82 kg"
+     ],
+     "often_delayed_by_over_30_min": true
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 83000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -17
+   },
+   "price": 6061,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1kyUlRZeE1UUWFDZ2l0THhBQUdnTkpUbEk0SEhDT013PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIjZFIiwiNjExNCJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 12:30"
+     },
+     "arrival_airport": {
+      "name": "Chaudhary Charan Singh International Airport",
+      "id": "LKO",
+      "time": "2027-01-07 13:45"
+     },
+     "duration": 75,
+     "airplane": "Boeing 737MAX 8 Passenger",
+     "airline": "Air India Express",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IX.png",
+     "travel_class": "Economy",
+     "flight_number": "IX 1392",
+     "legroom": "30 in",
+     "extensions": [
+      "Average legroom (30 in)",
+      "In-seat USB outlet",
+      "Carbon emissions estimate: 53 kg"
+     ]
+    },
+    {
+     "departure_airport": {
+      "name": "Chaudhary Charan Singh International Airport",
+      "id": "LKO",
+      "time": "2027-01-07 20:05"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 22:40"
+     },
+     "duration": 155,
+     "airplane": "Boeing 737MAX 8 Passenger",
+     "airline": "Air India Express",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IX.png",
+     "travel_class": "Economy",
+     "flight_number": "IX 1381",
+     "legroom": "29 in",
+     "extensions": [
+      "Below average legroom (29 in)",
+      "In-seat USB outlet",
+      "Carbon emissions estimate: 96 kg"
+     ],
+     "often_delayed_by_over_30_min": true
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 380,
+     "name": "Chaudhary Charan Singh International Airport",
+     "id": "LKO"
+    }
+   ],
+   "total_duration": 610,
+   "carbon_emissions": {
+    "this_flight": 150000,
+    "typical_for_this_route": 100000,
+    "difference_percent": 50
+   },
+   "price": 6402,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IX.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZzFKV0RFek9USjhTVmd4TXpneEdnb0lnaklRQUJvRFNVNVNPQnh3L2pVPSIsW1siREVMIiwiMjAyNy0wMS0wNyIsIkxLTyIsbnVsbCwiSVgiLCIxMzkyIl0sWyJMS08iLCIyMDI3LTAxLTA3IiwiQk9NIixudWxsLCJJWCIsIjEzODEiXV1d"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 05:30"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 07:55"
+     },
+     "duration": 145,
+     "airplane": "Airbus A321",
+     "airline": "Air India",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+     "travel_class": "Economy",
+     "flight_number": "AI 2573",
+     "legroom": "29 in",
+     "extensions": [
+      "Below average legroom (29 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 122 kg"
+     ]
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 122000,
+    "typical_for_this_route": 100000,
+    "difference_percent": 22
+   },
+   "price": 6525,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pCU1RJMU56TWFDZ2o5TWhBQUdnTkpUbEk0SEhDRE53PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIkFJIiwiMjU3MyJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 17:00"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 19:25"
+     },
+     "duration": 145,
+     "airplane": "Boeing 777",
+     "airline": "Air India",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+     "travel_class": "Economy",
+     "flight_number": "AI 441",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "In-seat power & USB outlets",
+      "Stream media to your device",
+      "Carbon emissions estimate: 108 kg"
+     ]
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 109000,
+    "typical_for_this_route": 100000,
+    "difference_percent": 9
+   },
+   "price": 6525,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1ZCU1RRME1Sb0tDUDB5RUFBYUEwbE9VamdjY0lNMyIsW1siREVMIiwiMjAyNy0wMS0wNyIsIkJPTSIsbnVsbCwiQUkiLCI0NDEiXV1d"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 22:00"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-08 00:25"
+     },
+     "duration": 145,
+     "airplane": "Airbus A320neo",
+     "airline": "Air India",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+     "travel_class": "Economy",
+     "flight_number": "AI 2999",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "In-seat USB outlet",
+      "Stream media to your device",
+      "Carbon emissions estimate: 96 kg"
+     ],
+     "often_delayed_by_over_30_min": true
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 97000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -3
+   },
+   "price": 6525,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pCU1RJNU9Ua2FDZ2o5TWhBQUdnTkpUbEk0SEhDRE53PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIkFJIiwiMjk5OSJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 22:30"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-08 00:55"
+     },
+     "duration": 145,
+     "airplane": "Airbus A320neo",
+     "airline": "Air India",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+     "travel_class": "Economy",
+     "flight_number": "AI 2437",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "In-seat USB outlet",
+      "Stream media to your device",
+      "Carbon emissions estimate: 96 kg"
+     ],
+     "often_delayed_by_over_30_min": true
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 97000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -3
+   },
+   "price": 6525,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pCU1RJME16Y2FDZ2o5TWhBQUdnTkpUbEk0SEhDRE53PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIkFJIiwiMjQzNyJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 06:05"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 08:25"
+     },
+     "duration": 140,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+     "travel_class": "Economy",
+     "flight_number": "6E 6218",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 82 kg"
+     ]
+    }
+   ],
+   "total_duration": 140,
+   "carbon_emissions": {
+    "this_flight": 83000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -17
+   },
+   "price": 6533,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1kyUlRZeU1UZ2FDZ2lGTXhBQUdnTkpUbEk0SEhDTE53PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIjZFIiwiNjIxOCJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 07:00"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 09:25"
+     },
+     "duration": 145,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+     "travel_class": "Economy",
+     "flight_number": "6E 6814",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 82 kg"
+     ]
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 83000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -17
+   },
+   "price": 6533,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1kyUlRZNE1UUWFDZ2lGTXhBQUdnTkpUbEk0SEhDTE53PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIjZFIiwiNjgxNCJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 08:00"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 10:15"
+     },
+     "duration": 135,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+     "travel_class": "Economy",
+     "flight_number": "6E 320",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 82 kg"
+     ]
+    }
+   ],
+   "total_duration": 135,
+   "carbon_emissions": {
+    "this_flight": 83000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -17
+   },
+   "price": 6533,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1UyUlRNeU1Cb0tDSVV6RUFBYUEwbE9VamdjY0lzMyIsW1siREVMIiwiMjAyNy0wMS0wNyIsIkJPTSIsbnVsbCwiNkUiLCIzMjAiXV1d"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 08:45"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 11:10"
+     },
+     "duration": 145,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+     "travel_class": "Economy",
+     "flight_number": "6E 675",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 82 kg"
+     ]
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 83000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -17
+   },
+   "price": 6533,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1UyUlRZM05Sb0tDSVV6RUFBYUEwbE9VamdjY0lzMyIsW1siREVMIiwiMjAyNy0wMS0wNyIsIkJPTSIsbnVsbCwiNkUiLCI2NzUiXV1d"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 09:30"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 12:05"
+     },
+     "duration": 155,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+     "travel_class": "Economy",
+     "flight_number": "6E 6107",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 82 kg"
+     ]
+    }
+   ],
+   "total_duration": 155,
+   "carbon_emissions": {
+    "this_flight": 83000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -17
+   },
+   "price": 6533,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1kyUlRZeE1EY2FDZ2lGTXhBQUdnTkpUbEk0SEhDTE53PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIjZFIiwiNjEwNyJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 17:45"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 20:10"
+     },
+     "duration": 145,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+     "travel_class": "Economy",
+     "flight_number": "6E 328",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 82 kg"
+     ]
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 83000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -17
+   },
+   "price": 6533,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1UyUlRNeU9Cb0tDSVV6RUFBYUEwbE9VamdjY0lzMyIsW1siREVMIiwiMjAyNy0wMS0wNyIsIkJPTSIsbnVsbCwiNkUiLCIzMjgiXV1d"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 18:30"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 21:15"
+     },
+     "duration": 165,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+     "travel_class": "Economy",
+     "flight_number": "6E 329",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 82 kg"
+     ]
+    }
+   ],
+   "total_duration": 165,
+   "carbon_emissions": {
+    "this_flight": 83000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -17
+   },
+   "price": 6533,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1UyUlRNeU9Sb0tDSVV6RUFBYUEwbE9VamdjY0lzMyIsW1siREVMIiwiMjAyNy0wMS0wNyIsIkJPTSIsbnVsbCwiNkUiLCIzMjkiXV1d"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 19:15"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 21:40"
+     },
+     "duration": 145,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+     "travel_class": "Economy",
+     "flight_number": "6E 354",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 82 kg"
+     ],
+     "often_delayed_by_over_30_min": true
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 83000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -17
+   },
+   "price": 6533,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1UyUlRNMU5Cb0tDSVV6RUFBYUEwbE9VamdjY0lzMyIsW1siREVMIiwiMjAyNy0wMS0wNyIsIkJPTSIsbnVsbCwiNkUiLCIzNTQiXV1d"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 20:00"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 22:25"
+     },
+     "duration": 145,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+     "travel_class": "Economy",
+     "flight_number": "6E 303",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 82 kg"
+     ],
+     "often_delayed_by_over_30_min": true
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 83000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -17
+   },
+   "price": 6533,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1UyUlRNd014b0tDSVV6RUFBYUEwbE9VamdjY0lzMyIsW1siREVMIiwiMjAyNy0wMS0wNyIsIkJPTSIsbnVsbCwiNkUiLCIzMDMiXV1d"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 21:00"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 23:25"
+     },
+     "duration": 145,
+     "airplane": "Airbus A321neo",
+     "airline": "IndiGo",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+     "travel_class": "Economy",
+     "flight_number": "6E 853",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "Carbon emissions estimate: 82 kg"
+     ],
+     "often_delayed_by_over_30_min": true
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 83000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -17
+   },
+   "price": 6533,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1UyUlRnMU14b0tDSVV6RUFBYUEwbE9VamdjY0lzMyIsW1siREVMIiwiMjAyNy0wMS0wNyIsIkJPTSIsbnVsbCwiNkUiLCI4NTMiXV1d"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 11:00"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 13:25"
+     },
+     "duration": 145,
+     "airplane": "Airbus A320neo",
+     "airline": "Air India",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+     "travel_class": "Economy",
+     "flight_number": "AI 2945",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "In-seat USB outlet",
+      "Stream media to your device",
+      "Carbon emissions estimate: 96 kg"
+     ]
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 97000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -3
+   },
+   "price": 6636,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pCU1RJNU5EVWFDZ2pzTXhBQUdnTkpUbEk0SEhEN053PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIkFJIiwiMjk0NSJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 11:30"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 13:45"
+     },
+     "duration": 135,
+     "airplane": "Boeing 787",
+     "airline": "Air India",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+     "travel_class": "Economy",
+     "flight_number": "AI 2425",
+     "legroom": "33 in",
+     "extensions": [
+      "Above average legroom (33 in)",
+      "In-seat power & USB outlets",
+      "Stream media to your device",
+      "Carbon emissions estimate: 97 kg"
+     ]
+    }
+   ],
+   "total_duration": 135,
+   "carbon_emissions": {
+    "this_flight": 97000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -3
+   },
+   "price": 6636,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pCU1RJME1qVWFDZ2pzTXhBQUdnTkpUbEk0SEhEN053PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIkFJIiwiMjQyNSJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 12:00"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 14:25"
+     },
+     "duration": 145,
+     "airplane": "Airbus A321",
+     "airline": "Air India",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+     "travel_class": "Economy",
+     "flight_number": "AI 2587",
+     "legroom": "29 in",
+     "extensions": [
+      "Below average legroom (29 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 122 kg"
+     ]
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 122000,
+    "typical_for_this_route": 100000,
+    "difference_percent": 22
+   },
+   "price": 6636,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pCU1RJMU9EY2FDZ2pzTXhBQUdnTkpUbEk0SEhEN053PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIkFJIiwiMjU4NyJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 13:10"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 15:20"
+     },
+     "duration": 130,
+     "airplane": "Airbus A320neo",
+     "airline": "Air India",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+     "travel_class": "Economy",
+     "flight_number": "AI 2987",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "In-seat USB outlet",
+      "Stream media to your device",
+      "Carbon emissions estimate: 96 kg"
+     ]
+    }
+   ],
+   "total_duration": 130,
+   "carbon_emissions": {
+    "this_flight": 97000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -3
+   },
+   "price": 6636,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pCU1RJNU9EY2FDZ2pzTXhBQUdnTkpUbEk0SEhEN053PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIkFJIiwiMjk4NyJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 13:30"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 15:55"
+     },
+     "duration": 145,
+     "airplane": "Airbus A320neo",
+     "airline": "Air India",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+     "travel_class": "Economy",
+     "flight_number": "AI 2951",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "In-seat USB outlet",
+      "Stream media to your device",
+      "Carbon emissions estimate: 96 kg"
+     ]
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 97000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -3
+   },
+   "price": 6636,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pCU1RJNU5URWFDZ2pzTXhBQUdnTkpUbEk0SEhEN053PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIkFJIiwiMjk1MSJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 16:30"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 18:55"
+     },
+     "duration": 145,
+     "airplane": "Airbus A320neo",
+     "airline": "Air India",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+     "travel_class": "Economy",
+     "flight_number": "AI 2941",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "In-seat USB outlet",
+      "Stream media to your device",
+      "Carbon emissions estimate: 96 kg"
+     ]
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 97000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -3
+   },
+   "price": 6636,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pCU1RJNU5ERWFDZ2pzTXhBQUdnTkpUbEk0SEhEN053PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIkFJIiwiMjk0MSJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 21:00"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 23:25"
+     },
+     "duration": 145,
+     "airplane": "Airbus A320neo",
+     "airline": "Air India",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+     "travel_class": "Economy",
+     "flight_number": "AI 2981",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "In-seat USB outlet",
+      "Stream media to your device",
+      "Carbon emissions estimate: 96 kg"
+     ]
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 97000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -3
+   },
+   "price": 6636,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pCU1RJNU9ERWFDZ2pzTXhBQUdnTkpUbEk0SEhEN053PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIkFJIiwiMjk4MSJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 21:30"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 23:45"
+     },
+     "duration": 135,
+     "airplane": "Airbus A320neo",
+     "airline": "Air India",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+     "travel_class": "Economy",
+     "flight_number": "AI 2433",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "In-seat USB outlet",
+      "Stream media to your device",
+      "Carbon emissions estimate: 96 kg"
+     ],
+     "often_delayed_by_over_30_min": true
+    }
+   ],
+   "total_duration": 135,
+   "carbon_emissions": {
+    "this_flight": 97000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -3
+   },
+   "price": 6636,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pCU1RJME16TWFDZ2pzTXhBQUdnTkpUbEk0SEhEN053PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIkFJIiwiMjQzMyJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 20:40"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 23:10"
+     },
+     "duration": 150,
+     "airplane": "Boeing 737MAX 8 Passenger",
+     "airline": "Air India Express",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IX.png",
+     "travel_class": "Economy",
+     "flight_number": "IX 1235",
+     "legroom": "29 in",
+     "extensions": [
+      "Below average legroom (29 in)",
+      "In-seat USB outlet",
+      "Carbon emissions estimate: 92 kg"
+     ],
+     "often_delayed_by_over_30_min": true
+    }
+   ],
+   "total_duration": 150,
+   "carbon_emissions": {
+    "this_flight": 92000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -8
+   },
+   "price": 6696,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IX.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pKV0RFeU16VWFDZ2lvTkJBQUdnTkpUbEk0SEhDN09BPT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIklYIiwiMTIzNSJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 08:50"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 11:15"
+     },
+     "duration": 145,
+     "airplane": "Boeing 737MAX 8 Passenger",
+     "airline": "Air India Express",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IX.png",
+     "travel_class": "Economy",
+     "flight_number": "IX 1056",
+     "legroom": "29 in",
+     "extensions": [
+      "Below average legroom (29 in)",
+      "In-seat USB outlet",
+      "Carbon emissions estimate: 92 kg"
+     ]
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 92000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -8
+   },
+   "price": 6958,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IX.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pKV0RFd05UWWFDZ2l1TmhBQUdnTkpUbEk0SEhEV09nPT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIklYIiwiMTA1NiJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 07:10"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 09:30"
+     },
+     "duration": 140,
+     "airplane": "Boeing 737MAX 8 Passenger",
+     "airline": "Akasa Air",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QP.png",
+     "travel_class": "Economy",
+     "flight_number": "QP 1805",
+     "extensions": [
+      "Carbon emissions estimate: 82 kg"
+     ]
+    }
+   ],
+   "total_duration": 140,
+   "carbon_emissions": {
+    "this_flight": 82000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -18
+   },
+   "price": 6988,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QP.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pSVURFNE1EVWFDZ2pNTmhBQUdnTkpUbEk0SEhEM09nPT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIlFQIiwiMTgwNSJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 10:10"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 12:40"
+     },
+     "duration": 150,
+     "airplane": "Boeing 737MAX 8 Passenger",
+     "airline": "Akasa Air",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QP.png",
+     "travel_class": "Economy",
+     "flight_number": "QP 1112",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "In-seat USB outlet",
+      "Carbon emissions estimate: 82 kg"
+     ]
+    }
+   ],
+   "total_duration": 150,
+   "carbon_emissions": {
+    "this_flight": 82000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -18
+   },
+   "price": 6988,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QP.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pSVURFeE1USWFDZ2pNTmhBQUdnTkpUbEk0SEhEM09nPT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIlFQIiwiMTExMiJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 16:20"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 18:45"
+     },
+     "duration": 145,
+     "airplane": "Boeing 737MAX 8 Passenger",
+     "airline": "Akasa Air",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QP.png",
+     "travel_class": "Economy",
+     "flight_number": "QP 1114",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "In-seat USB outlet",
+      "Carbon emissions estimate: 85 kg"
+     ],
+     "often_delayed_by_over_30_min": true
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 86000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -14
+   },
+   "price": 6988,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QP.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pSVURFeE1UUWFDZ2pNTmhBQUdnTkpUbEk0SEhEM09nPT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIlFQIiwiMTExNCJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 18:10"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 20:40"
+     },
+     "duration": 150,
+     "airplane": "Boeing 737MAX 8 Passenger",
+     "airline": "Akasa Air",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QP.png",
+     "travel_class": "Economy",
+     "flight_number": "QP 1118",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "In-seat USB outlet",
+      "Carbon emissions estimate: 85 kg"
+     ],
+     "often_delayed_by_over_30_min": true
+    }
+   ],
+   "total_duration": 150,
+   "carbon_emissions": {
+    "this_flight": 86000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -14
+   },
+   "price": 6988,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QP.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pSVURFeE1UZ2FDZ2pNTmhBQUdnTkpUbEk0SEhEM09nPT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIlFQIiwiMTExOCJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 19:55"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 22:25"
+     },
+     "duration": 150,
+     "airplane": "Boeing 737MAX 8 Passenger",
+     "airline": "Akasa Air",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QP.png",
+     "travel_class": "Economy",
+     "flight_number": "QP 1845",
+     "extensions": [
+      "Carbon emissions estimate: 82 kg"
+     ]
+    }
+   ],
+   "total_duration": 150,
+   "carbon_emissions": {
+    "this_flight": 82000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -18
+   },
+   "price": 6988,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QP.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pSVURFNE5EVWFDZ2pNTmhBQUdnTkpUbEk0SEhEM09nPT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIlFQIiwiMTg0NSJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 06:20"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 08:55"
+     },
+     "duration": 155,
+     "airplane": "Airbus A320neo",
+     "airline": "Air India",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+     "travel_class": "Economy",
+     "flight_number": "AI 2975",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "In-seat USB outlet",
+      "Stream media to your device",
+      "Carbon emissions estimate: 96 kg"
+     ]
+    }
+   ],
+   "total_duration": 155,
+   "carbon_emissions": {
+    "this_flight": 97000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -3
+   },
+   "price": 7113,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pCU1RJNU56VWFDZ2pKTnhBQUdnTkpUbEk0SEhEOU93PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIkFJIiwiMjk3NSJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 07:00"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 09:20"
+     },
+     "duration": 140,
+     "airplane": "Airbus A320neo",
+     "airline": "Air India",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+     "travel_class": "Economy",
+     "flight_number": "AI 2429",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "In-seat USB outlet",
+      "Stream media to your device",
+      "Carbon emissions estimate: 96 kg"
+     ]
+    }
+   ],
+   "total_duration": 140,
+   "carbon_emissions": {
+    "this_flight": 97000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -3
+   },
+   "price": 7113,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pCU1RJME1qa2FDZ2pKTnhBQUdnTkpUbEk0SEhEOU93PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIkFJIiwiMjQyOSJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 07:30"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 09:45"
+     },
+     "duration": 135,
+     "airplane": "Airbus A350",
+     "airline": "Air India",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+     "travel_class": "Economy",
+     "flight_number": "AI 2943",
+     "legroom": "31 in",
+     "extensions": [
+      "Average legroom (31 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 94 kg"
+     ]
+    }
+   ],
+   "total_duration": 135,
+   "carbon_emissions": {
+    "this_flight": 95000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -5
+   },
+   "price": 7113,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pCU1RJNU5ETWFDZ2pKTnhBQUdnTkpUbEk0SEhEOU93PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIkFJIiwiMjk0MyJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 08:30"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 10:45"
+     },
+     "duration": 135,
+     "airplane": "Airbus A320neo",
+     "airline": "Air India",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+     "travel_class": "Economy",
+     "flight_number": "AI 2678",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "In-seat USB outlet",
+      "Stream media to your device",
+      "Carbon emissions estimate: 96 kg"
+     ]
+    }
+   ],
+   "total_duration": 135,
+   "carbon_emissions": {
+    "this_flight": 97000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -3
+   },
+   "price": 7113,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pCU1RJMk56Z2FDZ2pKTnhBQUdnTkpUbEk0SEhEOU93PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIkFJIiwiMjY3OCJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 09:00"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 11:15"
+     },
+     "duration": 135,
+     "airplane": "Airbus A320neo",
+     "airline": "Air India",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+     "travel_class": "Economy",
+     "flight_number": "AI 2963",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "In-seat USB outlet",
+      "Stream media to your device",
+      "Carbon emissions estimate: 96 kg"
+     ]
+    }
+   ],
+   "total_duration": 135,
+   "carbon_emissions": {
+    "this_flight": 97000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -3
+   },
+   "price": 7113,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pCU1RJNU5qTWFDZ2pKTnhBQUdnTkpUbEk0SEhEOU93PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIkFJIiwiMjk2MyJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 09:30"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 11:55"
+     },
+     "duration": 145,
+     "airplane": "Airbus A320neo",
+     "airline": "Air India",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+     "travel_class": "Economy",
+     "flight_number": "AI 2927",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "In-seat USB outlet",
+      "Stream media to your device",
+      "Carbon emissions estimate: 96 kg"
+     ]
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 97000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -3
+   },
+   "price": 7113,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pCU1RJNU1qY2FDZ2pKTnhBQUdnTkpUbEk0SEhEOU93PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIkFJIiwiMjkyNyJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 20:00"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 22:25"
+     },
+     "duration": 145,
+     "airplane": "Airbus A321",
+     "airline": "Air India",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+     "travel_class": "Economy",
+     "flight_number": "AI 2805",
+     "legroom": "29 in",
+     "extensions": [
+      "Below average legroom (29 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 122 kg"
+     ],
+     "often_delayed_by_over_30_min": true
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 122000,
+    "typical_for_this_route": 100000,
+    "difference_percent": 22
+   },
+   "price": 7113,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pCU1RJNE1EVWFDZ2pKTnhBQUdnTkpUbEk0SEhEOU93PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIkFJIiwiMjgwNSJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 20:30"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 23:00"
+     },
+     "duration": 150,
+     "airplane": "Airbus A320neo",
+     "airline": "Air India",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+     "travel_class": "Economy",
+     "flight_number": "AI 2957",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "In-seat USB outlet",
+      "Stream media to your device",
+      "Carbon emissions estimate: 96 kg"
+     ]
+    }
+   ],
+   "total_duration": 150,
+   "carbon_emissions": {
+    "this_flight": 97000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -3
+   },
+   "price": 7113,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pCU1RJNU5UY2FDZ2pKTnhBQUdnTkpUbEk0SEhEOU93PT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIkFJIiwiMjk1NyJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 23:00"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-08 01:25"
+     },
+     "duration": 145,
+     "airplane": "Airbus A320neo",
+     "airline": "Air India",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+     "travel_class": "Economy",
+     "flight_number": "AI 2439",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "In-seat USB outlet",
+      "Stream media to your device",
+      "Carbon emissions estimate: 96 kg"
+     ],
+     "often_delayed_by_over_30_min": true
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 97000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -3
+   },
+   "price": 7801,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pCU1RJME16a2FDZ2o1UEJBQUdnTkpUbEk0SEhEa1FRPT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIkFJIiwiMjQzOSJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 19:00"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 21:25"
+     },
+     "duration": 145,
+     "airplane": "Airbus A321",
+     "airline": "Air India",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+     "travel_class": "Economy",
+     "flight_number": "AI 2977",
+     "legroom": "29 in",
+     "extensions": [
+      "Below average legroom (29 in)",
+      "Wi-Fi for a fee",
+      "In-seat power & USB outlets",
+      "On-demand video",
+      "Carbon emissions estimate: 122 kg"
+     ],
+     "often_delayed_by_over_30_min": true
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 122000,
+    "typical_for_this_route": 100000,
+    "difference_percent": 22
+   },
+   "price": 9135,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pCU1RJNU56Y2FDZ2l2UnhBQUdnTkpUbEk0SEhDRVRRPT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIkFJIiwiMjk3NyJdXV0="
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Indira Gandhi International Airport",
+      "id": "DEL",
+      "time": "2027-01-07 18:00"
+     },
+     "arrival_airport": {
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+      "id": "BOM",
+      "time": "2027-01-07 20:25"
+     },
+     "duration": 145,
+     "airplane": "Airbus A320neo",
+     "airline": "Air India",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+     "travel_class": "Economy",
+     "flight_number": "AI 2955",
+     "legroom": "28 in",
+     "extensions": [
+      "Below average legroom (28 in)",
+      "In-seat USB outlet",
+      "Stream media to your device",
+      "Carbon emissions estimate: 96 kg"
+     ],
+     "often_delayed_by_over_30_min": true
+    }
+   ],
+   "total_duration": 145,
+   "carbon_emissions": {
+    "this_flight": 97000,
+    "typical_for_this_route": 100000,
+    "difference_percent": -3
+   },
+   "price": 9276,
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+   "booking_token": "WyJDalJJWkcxVU1XVnpZbVJOYkRSQlJVMUVOMmRDUnkwdExTMHRMUzB0Y0daaWEya3hNRUZCUVVGQlIzTlpVbWwzU25WT01YRkJFZ1pCU1RJNU5UVWFDZ2k4U0JBQUdnTkpUbEk0SEhDY1RnPT0iLFtbIkRFTCIsIjIwMjctMDEtMDciLCJCT00iLG51bGwsIkFJIiwiMjk1NSJdXV0="
+  }
+ ],
+ "price_insights": {
+  "lowest_price": 6061,
+  "price_level": "typical",
+  "typical_price_range": [
+   5500,
+   6100
+  ],
+  "price_history": [
+   [
+    1791484200,
+    6620
+   ],
+   [
+    1791570600,
+    6936
+   ],
+   [
+    1791657000,
+    6936
+   ],
+   [
+    1791743400,
+    6962
+   ],
+   [
+    1791829800,
+    6962
+   ],
+   [
+    1791916200,
+    6962
+   ],
+   [
+    1792002600,
+    6962
+   ],
+   [
+    1792089000,
+    6962
+   ],
+   [
+    1792175400,
+    6962
+   ],
+   [
+    1792261800,
+    6962
+   ],
+   [
+    1792348200,
+    6962
+   ],
+   [
+    1792434600,
+    6962
+   ],
+   [
+    1792521000,
+    6962
+   ],
+   [
+    1792607400,
+    6854
+   ],
+   [
+    1792693800,
+    6936
+   ],
+   [
+    1792780200,
+    6898
+   ],
+   [
+    1792866600,
+    6962
+   ],
+   [
+    1792953000,
+    5976
+   ],
+   [
+    1793039400,
+    5976
+   ],
+   [
+    1793125800,
+    5976
+   ],
+   [
+    1793212200,
+    5976
+   ],
+   [
+    1793298600,
+    5976
+   ],
+   [
+    1793385000,
+    6688
+   ],
+   [
+    1793471400,
+    6094
+   ],
+   [
+    1793557800,
+    6094
+   ],
+   [
+    1793644200,
+    6094
+   ],
+   [
+    1793730600,
+    6311
+   ],
+   [
+    1793817000,
+    6311
+   ],
+   [
+    1793903400,
+    6311
+   ],
+   [
+    1793989800,
+    6311
+   ],
+   [
+    1794076200,
+    6311
+   ],
+   [
+    1794162600,
+    6311
+   ],
+   [
+    1794249000,
+    6311
+   ],
+   [
+    1794335400,
+    6301
+   ],
+   [
+    1794421800,
+    6311
+   ],
+   [
+    1794508200,
+    6311
+   ],
+   [
+    1794594600,
+    6311
+   ],
+   [
+    1794681000,
+    6061
+   ],
+   [
+    1794767400,
+    6061
+   ],
+   [
+    1794853800,
+    4622
+   ],
+   [
+    1794940200,
+    4344
+   ],
+   [
+    1795026600,
+    4344
+   ],
+   [
+    1795113000,
+    5996
+   ],
+   [
+    1795199400,
+    5996
+   ],
+   [
+    1795285800,
+    5996
+   ],
+   [
+    1795372200,
+    5996
+   ],
+   [
+    1795458600,
+    5996
+   ],
+   [
+    1795545000,
+    5996
+   ],
+   [
+    1795631400,
+    5996
+   ],
+   [
+    1795717800,
+    5996
+   ],
+   [
+    1795804200,
+    5996
+   ],
+   [
+    1795890600,
+    5996
+   ],
+   [
+    1795977000,
+    5996
+   ],
+   [
+    1796063400,
+    5996
+   ],
+   [
+    1796149800,
+    6061
+   ],
+   [
+    1796236200,
+    6061
+   ],
+   [
+    1796322600,
+    6061
+   ],
+   [
+    1796409000,
+    6061
+   ],
+   [
+    1796495400,
+    5459
+   ],
+   [
+    1796581800,
+    5459
+   ],
+   [
+    1796668200,
+    6061
+   ]
+  ]
+ },
+ "airports": [
+  {
+   "departure": [
+    {
+     "airport": {
+      "id": "DEL",
+      "name": "Indira Gandhi International Airport"
+     },
+     "city": "New Delhi",
+     "country": "India",
+     "country_code": "IN",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkRqzwP-0z4pH29-KifVzfrxM5wwXx56g3Hoo_ebldH9Fy8a8EjGqPzd3fZqJSKoE5tSIRC2iGJxgqzQ",
+     "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY7HqndXM-ihFCu1qUKosYR--X_yXSd-0mkQHeSUaG5rkpq5Y6uxD8CMmYUCdngZE7mV0onuN2zv_aVxGGO8xv4FMcpMlWvbXdvJFcemY"
+    }
+   ],
+   "arrival": [
+    {
+     "airport": {
+      "id": "BOM",
+      "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai"
+     },
+     "city": "Mumbai",
+     "country": "India",
+     "country_code": "IN",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJ5Q0R5IIxjWsuWKt6lnlBIOlNfNwTqC8yBtOP_uMdzFrluYmn3jZ-6dyEWo6AbIH3x57scrUgF3gvWA",
+     "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMqVWevN4qkQ8u4HrxtHbv2Oy7UigPckL8bgZUJQWQgjvmJxG7oggYxd2Rw5MwjiBYzZFpr939opSbON9CxkwdD-7DK9it3TPq1ea8pxU"
+    }
+   ]
+  }
+ ]
+}
