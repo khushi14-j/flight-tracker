@@ -34,7 +34,8 @@ def parse_offers(data: Dict[str, Any], currency: str) -> List[Offer]:
         if not legs:
             continue
         if not isinstance(price, (int, float)) or price <= 0:
-            # Google lists the flight but has no fare: usually sold out or not bookable yet
+            # Google lists the flight but has no fare: sold out, or the airline doesn't share fares
+            # with Google (seen with Air India Express). The fallback provider covers the latter.
             unpriced.append(" / ".join(leg.get("flight_number", "?") for leg in legs))
             continue
         airlines = list(dict.fromkeys(leg.get("airline", "?") for leg in legs))  # unique, ordered
@@ -48,7 +49,7 @@ def parse_offers(data: Dict[str, Any], currency: str) -> List[Offer]:
             )
         )
     if unpriced:
-        log.info("%d flight(s) listed without a price (likely sold out): %s", len(unpriced), ", ".join(unpriced[:5]))
+        log.info("%d flight(s) listed without a fare from Google: %s", len(unpriced), ", ".join(unpriced[:5]))
     return offers
 
 
