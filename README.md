@@ -29,7 +29,20 @@ Set `MONTHLY_API_BUDGET` to your plan's monthly search limit.
 Create a watch (threshold in paise: 400000 = ₹4,000):
 ```bash
 curl -X POST localhost:8000/watches -H 'content-type: application/json' \
-  -d '{"origin":"DEL","dest":"BOM","depart_date":"2027-01-15","contact":"chat:1","rule_type":"below","threshold":400000}'
+  -d '{"origin":"DEL","dest":"BOM","depart_date":"2027-01-15","contact":"tg:123456789","rule_type":"below","threshold":400000}'
+```
+
+## Deployment (free)
+- Hourly worker on **GitHub Actions** (`.github/workflows/check-prices.yml`); tests run on every push.
+- **Neon** serverless Postgres; schema managed by **Alembic**.
+- Repository secrets: `DATABASE_URL`, `SERPAPI_API_KEY`, `TELEGRAM_BOT_TOKEN`.
+
+Manage watches against any database:
+```bash
+python -m app.manage add-watch DEL GWL 2026-12-31 --below 9000 --direct --contact tg:<chat_id>
+python -m app.manage list-watches
+python -m app.manage status
+USE_PROD_DB=1 python -m app.manage list-watches   # same, against the online database
 ```
 
 ## Results

@@ -1,0 +1,39 @@
+name: check-prices
+
+# Runs one worker pass per hour: check routes that are due, send pending alerts, exit.
+# The scheduler decides which routes are actually due, so most runs use no API calls.
+on:
+  schedule:
+    - cron: "17 * * * *"   # minute 17, not :00, when GitHub's scheduler is busiest
+  workflow_dispatch: {}    # "Run workflow" button for manual runs
+
+# Never run two passes at once: they would share one budget and could double-alert.
+concurrency:
+  group: check-prices
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Check prices and send alerts
+        run: python -m app.run_worker --once
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          FLIGHT_PROVIDER: serpapi
+          MONTHLY_API_BUDGET: ${{ vars.MONTHLY_API_BUDGET || '250' }}

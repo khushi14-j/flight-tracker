@@ -45,6 +45,17 @@ dispatcher ─► send pending alerts → mark sent / retry / failed
 | **Plausibility check** before storing (price > 0, not <10% or >10x the recent median) | A parsing bug showing "₹1" must not alert anyone | A real extreme fare could be dropped (rare; logged) |
 | Exponential backoff per route on provider failure | Failing calls don't burn the budget or hammer the API | Delayed data during outages |
 
+## Deployment
+GitHub Actions runs `python -m app.run_worker --once` every hour (`.github/workflows/check-prices.yml`) against
+Neon serverless Postgres. Each run applies migrations (a no-op when current), checks due routes, sends pending alerts, and exits.
+
+| Decision | Why | Cost |
+|---|---|---|
+| Scheduled job, not an always-on server | Routes are due every 3-24h; an always-on process would idle 99% of the time | Checks can start 5-15 min late (GitHub cron delay); hourly granularity |
+| `concurrency: check-prices` | Two overlapping runs would share one budget and could double-alert | A slow run delays the next one |
+| Neon serverless Postgres | Free tier, standard Postgres, `SKIP LOCKED` works | Cold start on first query; `pool_pre_ping` handles dropped connections |
+| Alembic migrations run at startup | Schema always matches the code that's running | A bad migration blocks the worker (fails loudly, not silently) |
+
 ## Data model
 ```
 route_queries (id, query_key UNIQUE, origin, dest, depart_date, return_date, cabin, adults,
