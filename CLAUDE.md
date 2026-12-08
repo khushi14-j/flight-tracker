@@ -3,7 +3,7 @@
 Read `docs/DESIGN.md` before changing behaviour. If a change contradicts a decision there, update the doc in the same change.
 
 ## Stack
-- Python 3.9 (keep compatible: use `Optional`/`List`, not `X | None`)
+- Python 3.9 locally (keep compatible: use `Optional`/`List`, not `X | None`); CI tests 3.12 and 3.13
 - FastAPI + SQLAlchemy 2.0; SQLite for dev and tests, Postgres in production (`DATABASE_URL`)
 - pytest
 

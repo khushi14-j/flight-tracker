@@ -11,8 +11,10 @@ jobs:
   test:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false  # one Python version failing shouldn't cancel the others
       matrix:
-        python-version: ["3.9", "3.12"]
+        # 3.9 (end of life) isn't available on current GitHub runners; it's still tested locally
+        python-version: ["3.12", "3.13"]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
