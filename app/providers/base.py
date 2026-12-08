@@ -17,6 +17,7 @@ class SearchRequest:
     return_date: Optional[date] = None
     cabin: str = "economy"
     adults: int = 1
+    max_stops: Optional[int] = None  # None = any, 0 = direct only
 
 
 @dataclass(frozen=True)

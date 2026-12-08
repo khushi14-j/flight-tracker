@@ -27,7 +27,9 @@ def get_session() -> Iterator[Session]:
 
 
 def get_or_create_route(session: Session, body: WatchCreate) -> RouteQuery:
-    key = make_query_key(body.origin, body.dest, body.depart_date, body.return_date, body.cabin, body.adults)
+    key = make_query_key(
+        body.origin, body.dest, body.depart_date, body.return_date, body.cabin, body.adults, body.max_stops
+    )
     rq = session.scalar(select(RouteQuery).where(RouteQuery.query_key == key))
     if rq is not None:
         return rq
@@ -39,6 +41,7 @@ def get_or_create_route(session: Session, body: WatchCreate) -> RouteQuery:
         return_date=body.return_date,
         cabin=body.cabin,
         adults=body.adults,
+        max_stops=body.max_stops,
         next_check_at=utcnow(),  # check new routes right away
     )
     session.add(rq)

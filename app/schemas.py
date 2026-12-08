@@ -11,6 +11,7 @@ class WatchCreate(BaseModel):
     return_date: Optional[date] = None
     cabin: Literal["economy", "premium_economy", "business", "first"] = "economy"
     adults: int = Field(1, ge=1, le=9)
+    max_stops: Optional[int] = Field(None, ge=0, le=2, description="0 = direct flights only; omit for any")
     contact: str = Field(pattern=r"^(tg:-?\d{1,20}|console:\S{1,100})$", examples=["tg:123456789"])
     rule_type: Literal["below", "drop_pct"]
     threshold: int = Field(gt=0, description="minor units (paise) for 'below', percent for 'drop_pct'")

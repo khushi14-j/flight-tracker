@@ -51,3 +51,10 @@ def test_list_and_delete(client):
 
 def test_route_prices_404(client):
     assert client.get("/routes/999/prices").status_code == 404
+
+
+def test_direct_only_is_a_separate_route(client):
+    a = client.post("/watches", json=body())
+    b = client.post("/watches", json=body(max_stops=0))
+    assert a.json()["route_query_id"] != b.json()["route_query_id"]
+    assert client.post("/watches", json=body(max_stops=5)).status_code == 422

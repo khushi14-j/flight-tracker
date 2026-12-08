@@ -34,7 +34,7 @@ def check_route(session: Session, rq: RouteQuery, provider: FlightProvider, now:
         rq.next_check_at = now + BUDGET_EXHAUSTED_RETRY
         return None
 
-    req = SearchRequest(rq.origin, rq.dest, rq.depart_date, rq.return_date, rq.cabin, rq.adults)
+    req = SearchRequest(rq.origin, rq.dest, rq.depart_date, rq.return_date, rq.cabin, rq.adults, rq.max_stops)
     try:
         offers = provider.search(req)
     except ProviderError as e:
@@ -42,6 +42,10 @@ def check_route(session: Session, rq: RouteQuery, provider: FlightProvider, now:
         rq.next_check_at = now + failure_backoff(rq.consecutive_failures)
         log.warning("provider error on %s (%d in a row): %s", rq.query_key, rq.consecutive_failures, e)
         return None
+
+    if rq.max_stops is not None:
+        # don't trust the provider's filter alone: a 1-stop fare must never alert a direct-only watch
+        offers = [o for o in offers if o.stops <= rq.max_stops]
 
     history = recent_prices(session, rq.id)
     valid = [o for o in offers if is_plausible(o, history)]
@@ -53,6 +57,7 @@ def check_route(session: Session, rq: RouteQuery, provider: FlightProvider, now:
     days_out = (rq.depart_date - now.date()).days
 
     if not valid:
+        log.info("no matching offers for %s (stop filter: %s)", rq.query_key, rq.max_stops)
         rq.next_check_at = now + next_check_interval(days_out, history)
         return None
 

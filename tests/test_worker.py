@@ -129,3 +129,22 @@ def test_dispatcher_retries_then_sends(session_factory, make_route):
     with session_factory() as s:
         alert = s.scalars(select(Alert)).one()
         assert (alert.status, alert.attempts) == ("sent", 1)
+
+
+def test_direct_only_route_ignores_connecting_flights(session_factory, make_route):
+    rid, _ = make_route(threshold=400000)
+    with session_factory() as s, s.begin():
+        s.get(RouteQuery, rid).max_stops = 0
+    seen = []
+
+    def offers(req):
+        seen.append(req)
+        return [Offer(300000, "INR", "Cheap", 1, ("X1", "X2")), Offer(500000, "INR", "Direct", 0, ("D1",))]
+
+    run_once(session_factory, FakeProvider(offers_fn=offers), now=NOW)
+
+    assert seen[0].max_stops == 0
+    with session_factory() as s:
+        pp = s.scalars(select(PricePoint)).one()
+        assert (pp.airline, pp.stops) == ("Direct", 0)
+    assert count(session_factory, Alert) == 0  # the cheap 1-stop fare must not trigger the ₹4,000 alert

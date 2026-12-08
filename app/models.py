@@ -9,7 +9,13 @@ from app.timeutil import utcnow
 
 
 def make_query_key(
-    origin: str, dest: str, depart_date: date, return_date: Optional[date], cabin: str, adults: int
+    origin: str,
+    dest: str,
+    depart_date: date,
+    return_date: Optional[date],
+    cabin: str,
+    adults: int,
+    max_stops: Optional[int] = None,
 ) -> str:
     """Stable key so identical searches from different users share one route_query.
 
@@ -17,7 +23,8 @@ def make_query_key(
     one-way trips and SQL treats NULLs as distinct in unique constraints.
     """
     ret = return_date.isoformat() if return_date else "oneway"
-    return f"{origin}-{dest}-{depart_date.isoformat()}-{ret}-{cabin}-{adults}"
+    stops = "any" if max_stops is None else str(max_stops)
+    return f"{origin}-{dest}-{depart_date.isoformat()}-{ret}-{cabin}-{adults}-stops{stops}"
 
 
 class RouteQuery(Base):
@@ -31,6 +38,7 @@ class RouteQuery(Base):
     return_date: Mapped[Optional[date]]
     cabin: Mapped[str] = mapped_column(String(16), default="economy")
     adults: Mapped[int] = mapped_column(default=1)
+    max_stops: Mapped[Optional[int]]  # None = any, 0 = direct only
     next_check_at: Mapped[datetime] = mapped_column(default=utcnow, index=True)
     last_checked_at: Mapped[Optional[datetime]]
     consecutive_failures: Mapped[int] = mapped_column(default=0)

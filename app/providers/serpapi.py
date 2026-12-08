@@ -67,6 +67,9 @@ class SerpApiProvider:
         }
         if req.return_date:
             params["return_date"] = req.return_date.isoformat()
+        if req.max_stops is not None:
+            # SerpApi: 1 = nonstop only, 2 = up to 1 stop, 3 = up to 2 stops (0 = any, the default)
+            params["stops"] = req.max_stops + 1
         return params
 
     def search(self, req: SearchRequest) -> List[Offer]:

@@ -98,3 +98,11 @@ def test_to_minor():
     assert to_minor(6061, "INR") == 606100
     assert to_minor(129.99, "USD") == 12999
     assert to_minor(15000, "JPY") == 15000
+
+
+def test_direct_only_sends_nonstop_param():
+    seen = []
+    provider_with(lambda r: httpx.Response(200, json=FIXTURE), seen).search(
+        SearchRequest("DEL", "GWL", date(2026, 12, 31), max_stops=0)
+    )
+    assert seen[0].url.params["stops"] == "1"
