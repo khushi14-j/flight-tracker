@@ -10,7 +10,7 @@ import time
 from app import budget
 from app.db import SessionLocal, init_db
 from app.dispatcher import dispatch_pending
-from app.notifiers import ConsoleNotifier
+from app.notifiers import get_notifier
 from app.providers import get_provider
 from app.timeutil import utcnow
 from app.worker import run_once
@@ -25,9 +25,13 @@ def main() -> None:
     args = parser.parse_args()
 
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
+    # httpx logs full request URLs at INFO, and our URLs carry secrets
+    # (Telegram bot token in the path, SerpApi api_key in the query string).
+    for noisy in ("httpx", "httpcore"):
+        logging.getLogger(noisy).setLevel(logging.WARNING)
     init_db()
     provider = get_provider()
-    notifier = ConsoleNotifier()
+    notifier = get_notifier()
 
     while True:
         checked = run_once(SessionLocal, provider)

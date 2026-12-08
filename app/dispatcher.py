@@ -6,7 +6,7 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.models import Alert, RouteQuery, Watch
-from app.notifiers import Notifier
+from app.notifiers import Notifier, PermanentNotifierError
 from app.timeutil import utcnow
 
 log = logging.getLogger(__name__)
@@ -53,7 +53,12 @@ def dispatch_pending(
                 alert.status = "sent"
                 alert.sent_at = now
                 sent += 1
-            except Exception as e:  # noqa: BLE001 — any notifier failure is retried
+            except PermanentNotifierError as e:
+                alert.attempts += 1
+                alert.status = "failed"
+                log.warning("alert %s failed permanently: %s", alert.id, e)
+                continue
+            except Exception as e:  # noqa: BLE001 — any other notifier failure is retried
                 alert.attempts += 1
                 if alert.attempts >= MAX_ATTEMPTS:
                     alert.status = "failed"

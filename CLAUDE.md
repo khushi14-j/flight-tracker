@@ -24,6 +24,7 @@ Read `docs/DESIGN.md` before changing behaviour. If a change contradicts a decis
 - Datetimes are naive UTC via `app.timeutil.utcnow()`.
 - Every provider call goes through the budget check in `app/budget.py`.
 - New providers implement `FlightProvider` and get tests using recorded responses in `tests/fixtures/`, not live calls. Scrub API keys from fixtures.
-- Never put API keys in exception messages or logs (httpx errors can include the URL).
+- Never put API keys in exception messages or logs. httpx errors and httpx's own INFO logs include the full URL;
+  `app/run_worker.py` keeps the httpx/httpcore loggers at WARNING. Keep it that way.
 - Keep changes small and reviewable; add or adjust tests with each behaviour change.
 - No scraping of airline or Google Flights pages.

@@ -10,7 +10,7 @@ def body(**overrides):
         "origin": "del",
         "dest": "BOM",
         "depart_date": (date.today() + timedelta(days=30)).isoformat(),
-        "contact": "chat:1",
+        "contact": "tg:1",
         "rule_type": "below",
         "threshold": 400000,
     }
@@ -19,8 +19,8 @@ def body(**overrides):
 
 
 def test_same_route_is_shared_across_users(client, session_factory):
-    a = client.post("/watches", json=body(contact="chat:1"))
-    b = client.post("/watches", json=body(contact="chat:2"))
+    a = client.post("/watches", json=body(contact="tg:1"))
+    b = client.post("/watches", json=body(contact="tg:2"))
     assert a.status_code == b.status_code == 201
     assert a.json()["route_query_id"] == b.json()["route_query_id"]
     with session_factory() as s:
@@ -43,9 +43,9 @@ def test_validation(client):
 
 def test_list_and_delete(client):
     w = client.post("/watches", json=body()).json()
-    assert len(client.get("/watches", params={"contact": "chat:1"}).json()) == 1
+    assert len(client.get("/watches", params={"contact": "tg:1"}).json()) == 1
     assert client.delete(f"/watches/{w['id']}").status_code == 204
-    assert client.get("/watches", params={"contact": "chat:1"}).json() == []
+    assert client.get("/watches", params={"contact": "tg:1"}).json() == []
     assert client.delete("/watches/999").status_code == 404
 
 

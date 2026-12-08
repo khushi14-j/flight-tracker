@@ -11,7 +11,7 @@ class WatchCreate(BaseModel):
     return_date: Optional[date] = None
     cabin: Literal["economy", "premium_economy", "business", "first"] = "economy"
     adults: int = Field(1, ge=1, le=9)
-    contact: str = Field(min_length=3, max_length=128)
+    contact: str = Field(pattern=r"^(tg:-?\d{1,20}|console:\S{1,100})$", examples=["tg:123456789"])
     rule_type: Literal["below", "drop_pct"]
     threshold: int = Field(gt=0, description="minor units (paise) for 'below', percent for 'drop_pct'")
     currency: str = Field("INR", pattern=r"^[A-Za-z]{3}$")
