@@ -1,0 +1,33 @@
+# Flight Price Tracker
+
+Watch flight routes and get alerted when prices drop. It's built to work within a **tight flight-API quota** (~100 calls/month).
+
+> Status: v1 skeleton. Fake provider, scheduler, alerts, API and tests work end to end.
+> Next: Duffel test provider, Telegram alerts, dashboard. See [docs/DESIGN.md](docs/DESIGN.md).
+
+## Highlights
+- **Shared route queries**: users watching the same flight share one API call.
+- **Adaptive scheduling**: checks more often near departure and when prices are volatile.
+- **Atomic monthly budget**, safe with several workers.
+- **Outbox alerts**: no lost alerts; at-least-once delivery; no spam (re-alerts only on a new low).
+- **Plausibility checks**: provider glitches ("₹1 flight") never reach users.
+- **Pluggable providers** behind a `FlightProvider` interface.
+
+## Run locally
+```bash
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+pytest -q
+
+uvicorn app.api:app --reload            # API at http://localhost:8000/docs
+python -m app.run_worker                # worker loop (fake provider by default)
+```
+
+Create a watch (threshold in paise: 400000 = ₹4,000):
+```bash
+curl -X POST localhost:8000/watches -H 'content-type: application/json' \
+  -d '{"origin":"DEL","dest":"BOM","depart_date":"2027-01-15","contact":"chat:1","rule_type":"below","threshold":400000}'
+```
+
+## Results
+_To fill in once real data is flowing: API calls saved, alert latency, fetch success rate._

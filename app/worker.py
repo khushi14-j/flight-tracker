@@ -1,0 +1,94 @@
+import logging
+from datetime import datetime, timedelta
+from typing import Callable, List, Optional
+
+from sqlalchemy import select
+from sqlalchemy.orm import Session
+
+from app import alerts, budget
+from app.models import PricePoint, RouteQuery
+from app.providers.base import FlightProvider, ProviderError, SearchRequest
+from app.scheduler import claim_next_due, failure_backoff, next_check_interval
+from app.timeutil import utcnow
+from app.validation import is_plausible
+
+log = logging.getLogger(__name__)
+BUDGET_EXHAUSTED_RETRY = timedelta(hours=6)
+
+
+def recent_prices(session: Session, route_query_id: int, limit: int = 20) -> List[int]:
+    """Newest first."""
+    return list(
+        session.scalars(
+            select(PricePoint.price_minor)
+            .where(PricePoint.route_query_id == route_query_id)
+            .order_by(PricePoint.fetched_at.desc(), PricePoint.id.desc())
+            .limit(limit)
+        )
+    )
+
+
+def check_route(session: Session, rq: RouteQuery, provider: FlightProvider, now: datetime) -> Optional[PricePoint]:
+    if not budget.try_consume(session, provider.name, now):
+        log.warning("budget exhausted for %s; deferring %s", provider.name, rq.query_key)
+        rq.next_check_at = now + BUDGET_EXHAUSTED_RETRY
+        return None
+
+    req = SearchRequest(rq.origin, rq.dest, rq.depart_date, rq.return_date, rq.cabin, rq.adults)
+    try:
+        offers = provider.search(req)
+    except ProviderError as e:
+        rq.consecutive_failures += 1
+        rq.next_check_at = now + failure_backoff(rq.consecutive_failures)
+        log.warning("provider error on %s (%d in a row): %s", rq.query_key, rq.consecutive_failures, e)
+        return None
+
+    history = recent_prices(session, rq.id)
+    valid = [o for o in offers if is_plausible(o, history)]
+    if len(valid) < len(offers):
+        log.warning("rejected %d implausible offers for %s", len(offers) - len(valid), rq.query_key)
+
+    rq.last_checked_at = now
+    rq.consecutive_failures = 0
+    days_out = (rq.depart_date - now.date()).days
+
+    if not valid:
+        rq.next_check_at = now + next_check_interval(days_out, history)
+        return None
+
+    best = min(valid, key=lambda o: o.price_minor)
+    pp = PricePoint(
+        route_query_id=rq.id,
+        price_minor=best.price_minor,
+        currency=best.currency,
+        airline=best.airline,
+        stops=best.stops,
+        offer_hash=best.offer_hash(),
+        provider=provider.name,
+        fetched_at=now,
+    )
+    session.add(pp)
+    session.flush()  # need pp.id for alerts
+
+    alerts.evaluate(session, pp, previous_price=history[0] if history else None)
+    rq.next_check_at = now + next_check_interval(days_out, [pp.price_minor] + history[:5])
+    return pp
+
+
+def run_once(
+    session_factory: Callable[[], Session],
+    provider: FlightProvider,
+    now: Optional[datetime] = None,
+    max_routes: int = 50,
+) -> int:
+    """Check due routes one per transaction, so a failure on one doesn't roll back others."""
+    now = now or utcnow()
+    checked = 0
+    for _ in range(max_routes):
+        with session_factory() as session, session.begin():
+            rq = claim_next_due(session, now)
+            if rq is None:
+                break
+            check_route(session, rq, provider, now)
+        checked += 1
+    return checked
