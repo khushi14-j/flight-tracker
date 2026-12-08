@@ -1,0 +1,94 @@
+{
+ "search_metadata": {
+  "id": "6b184d6a2f0857aa948f41d2",
+  "status": "Success",
+  "json_endpoint": "https://serpapi.com/searches/81y7PCRxd2Pxc8SpIGgvaVTk-dj1zXlu0hSAJKyxsfA/6b184d6a2f0857aa948f41d2.json",
+  "markdown_endpoint": "https://serpapi.com/searches/81y7PCRxd2Pxc8SpIGgvaVTk-dj1zXlu0hSAJKyxsfA/6b184d6a2f0857aa948f41d2.md",
+  "created_at": "2026-12-08 18:33:14 UTC",
+  "processed_at": "2026-12-08 18:33:14 UTC",
+  "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=INR&tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQkxScgcIARIDR1dMQAFIAXABmAEC&tfu=EgIIAQ",
+  "raw_html_file": "https://serpapi.com/searches/81y7PCRxd2Pxc8SpIGgvaVTk-dj1zXlu0hSAJKyxsfA/6b184d6a2f0857aa948f41d2.html",
+  "prettify_html_file": "https://serpapi.com/searches/81y7PCRxd2Pxc8SpIGgvaVTk-dj1zXlu0hSAJKyxsfA/6b184d6a2f0857aa948f41d2.prettify",
+  "total_time_taken": 14.24
+ },
+ "search_parameters": {
+  "engine": "google_flights",
+  "hl": "en",
+  "gl": "us",
+  "type": "2",
+  "departure_id": "BLR",
+  "arrival_id": "GWL",
+  "outbound_date": "2026-12-31",
+  "travel_class": 1,
+  "adults": 1,
+  "currency": "INR"
+ },
+ "other_flights": [
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Kempegowda International Airport Bengaluru",
+      "id": "BLR",
+      "time": "2026-12-31 12:50"
+     },
+     "arrival_airport": {
+      "name": "Rajmata Vijayaraje Scindia Airport Gwalior",
+      "id": "GWL",
+      "time": "2026-12-31 15:30"
+     },
+     "duration": 160,
+     "airplane": "Boeing 737",
+     "airline": "Air India Express",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IX.png",
+     "travel_class": "Economy",
+     "flight_number": "IX 2361",
+     "legroom": "29 in",
+     "extensions": [
+      "Below average legroom (29 in)",
+      "Carbon emissions estimate: 144 kg"
+     ]
+    }
+   ],
+   "total_duration": 160,
+   "carbon_emissions": {
+    "this_flight": 144000,
+    "typical_for_this_route": 114000,
+    "difference_percent": 26
+   },
+   "type": "One way",
+   "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IX.png",
+   "booking_token": "WyJDalJJZGpabU5sbE1XbTFNYVhkQlJEZGFWMmRDUnkwdExTMHRMUzB0TFhCbVltWmlORUZCUVVGQlIzTlpWRmhqVDBKNlpWRkJFZ1pKV0RJek5qRTRIQT09IixbWyJCTFIiLCIyMDI2LTEyLTMxIiwiR1dMIixudWxsLCJJWCIsIjIzNjEiXV1d"
+  }
+ ],
+ "airports": [
+  {
+   "departure": [
+    {
+     "airport": {
+      "id": "BLR",
+      "name": "Kempegowda International Airport Bengaluru"
+     },
+     "city": "Bengaluru",
+     "country": "India",
+     "country_code": "IN",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIQIUfZg6v3rdHMVD96D5vTNuXwVO7zsdZy0l7s2uiyV-xuK8nJlokAp_ChoLy9r0vjJWcOOBkEvBI2g",
+     "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFrS_QMxzjURYrYSPiuRW9uR9imYuBAhdE49jwKag7Ucgl0en4CNAtP0hf1MDSGdvhAw2s1-2w71_b-pcIyFOM1F1yMSPQLO5_XlgJc_4"
+    }
+   ],
+   "arrival": [
+    {
+     "airport": {
+      "id": "GWL",
+      "name": "Rajmata Vijayaraje Scindia Airport Gwalior"
+     },
+     "city": "Gwalior",
+     "country": "India",
+     "country_code": "IN",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-yXEUQpusOTVN0aLdJGhnVzxk0mDfWMVT-oC9SjbkQZfFXPFQqqs-yTJUbY4ICdFEbmkXxEMDsqNC6A",
+     "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJEhAI1djVsL5GLYKKOF2Eo6-8OX3WgxKiKugK37yWuqeE_t4x86UIbAzY_xfO9K4Alc1obARjeHsCf0LG-xxin6NdszDNG2foZEJhvW4"
+    }
+   ]
+  }
+ ]
+}

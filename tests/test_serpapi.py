@@ -106,3 +106,11 @@ def test_direct_only_sends_nonstop_param():
         SearchRequest("DEL", "GWL", date(2026, 12, 31), max_stops=0)
     )
     assert seen[0].url.params["stops"] == "1"
+
+
+def test_listed_but_unpriced_direct_flight_is_skipped_and_logged(caplog):
+    """Real BLR->GWL response: one direct flight shown without a fare (sold out)."""
+    raw = json.loads((Path(__file__).parent / "fixtures" / "serpapi_blr_gwl_raw.json").read_text())
+    with caplog.at_level("INFO"):
+        assert parse_offers(raw, "INR") == []
+    assert "IX 2361" in caplog.text

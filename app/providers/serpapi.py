@@ -6,6 +6,7 @@ Notes from real responses (see tests/fixtures/serpapi_del_bom_oneway.json):
 - Each result has `flights` (one per leg); stops = legs - 1.
 - For round trips (type=1) the price is the round-trip total; we only see outbound legs.
 """
+import logging
 from typing import Any, Dict, List, Optional
 
 import httpx
@@ -16,6 +17,7 @@ SERPAPI_URL = "https://serpapi.com/search.json"
 TRAVEL_CLASS = {"economy": 1, "premium_economy": 2, "business": 3, "first": 4}
 ZERO_DECIMAL_CURRENCIES = {"JPY", "KRW", "VND"}
 NO_RESULTS_MARKER = "hasn't returned any results"
+log = logging.getLogger(__name__)
 
 
 def to_minor(amount: float, currency: str) -> int:
@@ -25,10 +27,15 @@ def to_minor(amount: float, currency: str) -> int:
 
 def parse_offers(data: Dict[str, Any], currency: str) -> List[Offer]:
     offers = []
+    unpriced = []
     for item in (data.get("best_flights") or []) + (data.get("other_flights") or []):
         price = item.get("price")
         legs = item.get("flights") or []
-        if not isinstance(price, (int, float)) or price <= 0 or not legs:
+        if not legs:
+            continue
+        if not isinstance(price, (int, float)) or price <= 0:
+            # Google lists the flight but has no fare: usually sold out or not bookable yet
+            unpriced.append(" / ".join(leg.get("flight_number", "?") for leg in legs))
             continue
         airlines = list(dict.fromkeys(leg.get("airline", "?") for leg in legs))  # unique, ordered
         offers.append(
@@ -40,6 +47,8 @@ def parse_offers(data: Dict[str, Any], currency: str) -> List[Offer]:
                 flight_numbers=tuple(leg.get("flight_number", "") for leg in legs),
             )
         )
+    if unpriced:
+        log.info("%d flight(s) listed without a price (likely sold out): %s", len(unpriced), ", ".join(unpriced[:5]))
     return offers
 
 
