@@ -1,0 +1,1459 @@
+{
+ "status": true,
+ "timestamp": 1796755756194,
+ "data": {
+  "context": {
+   "status": "incomplete",
+   "sessionId": "KLUv_SD9XQUAQkwnH7DrzF2iFa5hmoqLbFIs_r63kJJWyVLwZVXRLRIHCQ5SFCQFQFAZMb5_33rta8HacjreFT-xHYjf_qTVdWHLY94shAF6AXGphRdO-FFifC1rs_s7NVL692ekyFNeF8HQPMBwbesyjqDTmi7pf_bc9OHtTKV3faynseNoZenKERBeYcTQ7a22afsW7Vvf25t6e-ZLv8qsPOlNBTBQLwMAHBQ04wIXOFNS"
+  },
+  "itineraries": [
+   {
+    "id": "10002-2612311250--32671-0-12027-2612311530",
+    "token": "H4sIAAAAAAAA_-Py5_Ll4uLisDQ1Mzc2NjUU4ubiNDSyMDOzMLAwkOLmeMUvwCMhr8CjYaQE5_BryGmx6RobmZkbGkFpKxYjYzNDB0YvBgAR-9ZUUQAAAA==",
+    "price": {
+     "raw": 8878,
+     "formatted": "₹8,878",
+     "pricingOptionId": "9MNrzzipCy5U"
+    },
+    "legs": [
+     {
+      "id": "10002-2612311250--32671-0-12027-2612311530",
+      "origin": {
+       "id": "BLR",
+       "entityId": "95673351",
+       "name": "Bengaluru",
+       "displayCode": "BLR",
+       "city": "Bengaluru",
+       "country": "India",
+       "isHighlighted": false
+      },
+      "destination": {
+       "id": "GWL",
+       "entityId": "128668080",
+       "name": "Gwalior",
+       "displayCode": "GWL",
+       "city": "Gwalior",
+       "country": "India",
+       "isHighlighted": false
+      },
+      "durationInMinutes": 160,
+      "stopCount": 0,
+      "isSmallestStops": false,
+      "departure": "2026-12-31T12:50:00",
+      "arrival": "2026-12-31T15:30:00",
+      "timeDeltaInDays": 0,
+      "carriers": {
+       "marketing": [
+        {
+         "id": -32671,
+         "alternateId": "IX",
+         "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/IX.png",
+         "name": "Air India Express"
+        }
+       ],
+       "operationType": "fully_operated"
+      },
+      "segments": [
+       {
+        "id": "10002-12027-2612311250-2612311530--32671",
+        "origin": {
+         "entityId": "95673351",
+         "flightPlaceId": "BLR",
+         "displayCode": "BLR",
+         "parent": {
+          "entityId": "27539471",
+          "flightPlaceId": "IBLR",
+          "displayCode": "BLR",
+          "name": "Bengaluru",
+          "type": "City"
+         },
+         "name": "Bengaluru",
+         "type": "Airport",
+         "country": "India"
+        },
+        "destination": {
+         "entityId": "128668080",
+         "flightPlaceId": "GWL",
+         "displayCode": "GWL",
+         "parent": {
+          "entityId": "27541965",
+          "flightPlaceId": "IGWL",
+          "displayCode": "GWL",
+          "name": "Gwalior",
+          "type": "City"
+         },
+         "name": "Gwalior",
+         "type": "Airport",
+         "country": "India"
+        },
+        "departure": "2026-12-31T12:50:00",
+        "arrival": "2026-12-31T15:30:00",
+        "durationInMinutes": 160,
+        "flightNumber": "2361",
+        "marketingCarrier": {
+         "id": -32671,
+         "name": "Air India Express",
+         "alternateId": "IX",
+         "allianceId": 0,
+         "displayCode": "IX"
+        },
+        "operatingCarrier": {
+         "id": -32671,
+         "name": "Air India Express",
+         "alternateId": "IX",
+         "allianceId": 0,
+         "displayCode": "IX"
+        },
+        "transport": {
+         "mode": "TRANSPORT_MODE_FLIGHT"
+        }
+       }
+      ]
+     }
+    ],
+    "isSelfTransfer": false,
+    "isProtectedSelfTransfer": false,
+    "farePolicy": {
+     "isChangeAllowed": false,
+     "isPartiallyChangeable": false,
+     "isCancellationAllowed": false,
+     "isPartiallyRefundable": false
+    },
+    "emissions": {
+     "emissionsKg": 144.132,
+     "emissionsDeltaPercentage": 26.923687,
+     "typicalEmissionsKg": 113.558,
+     "emissionsDeltaKg": 30.574005,
+     "emissionsLevel": "higher"
+    },
+    "fareAttributes": {},
+    "tags": [
+     "cheapest",
+     "shortest"
+    ],
+    "isMashUp": false,
+    "hasFlexibleOptions": false,
+    "score": 0.999
+   },
+   {
+    "id": "10002-2612311250--32672-0-12027-2612311530",
+    "token": "H4sIAAAAAAAA_-Py5_Ll4uLisDQ1Mzc2NjUU4ubiNDSyMDOzMLAwkOLmeMUvwCMhr8CjYaQE5_BryGmx6RobmZkbGUFoQysWSzNTcwdGLwYAR8kG8VEAAAA=",
+    "price": {
+     "raw": 9561,
+     "formatted": "₹9,561",
+     "pricingOptionId": "vpBTep397qp9"
+    },
+    "legs": [
+     {
+      "id": "10002-2612311250--32672-0-12027-2612311530",
+      "origin": {
+       "id": "BLR",
+       "entityId": "95673351",
+       "name": "Bengaluru",
+       "displayCode": "BLR",
+       "city": "Bengaluru",
+       "country": "India",
+       "isHighlighted": false
+      },
+      "destination": {
+       "id": "GWL",
+       "entityId": "128668080",
+       "name": "Gwalior",
+       "displayCode": "GWL",
+       "city": "Gwalior",
+       "country": "India",
+       "isHighlighted": false
+      },
+      "durationInMinutes": 160,
+      "stopCount": 0,
+      "isSmallestStops": false,
+      "departure": "2026-12-31T12:50:00",
+      "arrival": "2026-12-31T15:30:00",
+      "timeDeltaInDays": 0,
+      "carriers": {
+       "marketing": [
+        {
+         "id": -32672,
+         "alternateId": "AI",
+         "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/AI.png",
+         "name": "Air India"
+        }
+       ],
+       "operating": [
+        {
+         "id": -32671,
+         "alternateId": "IX",
+         "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/IX.png",
+         "name": "Air India Express"
+        }
+       ],
+       "operationType": "not_operated"
+      },
+      "segments": [
+       {
+        "id": "10002-12027-2612311250-2612311530--32672",
+        "origin": {
+         "entityId": "95673351",
+         "flightPlaceId": "BLR",
+         "displayCode": "BLR",
+         "parent": {
+          "entityId": "27539471",
+          "flightPlaceId": "IBLR",
+          "displayCode": "BLR",
+          "name": "Bengaluru",
+          "type": "City"
+         },
+         "name": "Bengaluru",
+         "type": "Airport",
+         "country": "India"
+        },
+        "destination": {
+         "entityId": "128668080",
+         "flightPlaceId": "GWL",
+         "displayCode": "GWL",
+         "parent": {
+          "entityId": "27541965",
+          "flightPlaceId": "IGWL",
+          "displayCode": "GWL",
+          "name": "Gwalior",
+          "type": "City"
+         },
+         "name": "Gwalior",
+         "type": "Airport",
+         "country": "India"
+        },
+        "departure": "2026-12-31T12:50:00",
+        "arrival": "2026-12-31T15:30:00",
+        "durationInMinutes": 160,
+        "flightNumber": "9657",
+        "marketingCarrier": {
+         "id": -32672,
+         "name": "Air India",
+         "alternateId": "AI",
+         "allianceId": -31999,
+         "displayCode": "AI"
+        },
+        "operatingCarrier": {
+         "id": -32671,
+         "name": "Air India Express",
+         "alternateId": "IX",
+         "allianceId": 0,
+         "displayCode": "IX"
+        },
+        "transport": {
+         "mode": "TRANSPORT_MODE_FLIGHT"
+        }
+       }
+      ]
+     }
+    ],
+    "isSelfTransfer": false,
+    "isProtectedSelfTransfer": false,
+    "farePolicy": {
+     "isChangeAllowed": false,
+     "isPartiallyChangeable": false,
+     "isCancellationAllowed": false,
+     "isPartiallyRefundable": false
+    },
+    "emissions": {
+     "emissionsKg": 144.132,
+     "emissionsDeltaPercentage": 26.923687,
+     "typicalEmissionsKg": 113.558,
+     "emissionsDeltaKg": 30.574005,
+     "emissionsLevel": "higher"
+    },
+    "fareAttributes": {},
+    "tags": [
+     "second_cheapest",
+     "second_shortest"
+    ],
+    "isMashUp": false,
+    "hasFlexibleOptions": false,
+    "score": 0.366726
+   },
+   {
+    "id": "10002-2612310445--32213-1-12027-2612311215",
+    "token": "H4sIAAAAAAAA_-Oay8jlw8XFxWFpamZubGxqKARnGxlIcXO84hfgkZBXYNHQVYJz2DQ0tNh0jY2MDI2NoLQVi6mBhaUDoxcDly8XkglC3FychkYWZmYWBhZIxnFpiCCM49HgxzTOzMAMbBwAHEJ99aAAAAA=",
+    "price": {
+     "raw": 10158.26,
+     "formatted": "₹10,159",
+     "pricingOptionId": "SCl2ygAoCGuc"
+    },
+    "legs": [
+     {
+      "id": "10002-2612310445--32213-1-12027-2612311215",
+      "origin": {
+       "id": "BLR",
+       "entityId": "95673351",
+       "name": "Bengaluru",
+       "displayCode": "BLR",
+       "city": "Bengaluru",
+       "country": "India",
+       "isHighlighted": false
+      },
+      "destination": {
+       "id": "GWL",
+       "entityId": "128668080",
+       "name": "Gwalior",
+       "displayCode": "GWL",
+       "city": "Gwalior",
+       "country": "India",
+       "isHighlighted": false
+      },
+      "durationInMinutes": 450,
+      "stopCount": 1,
+      "isSmallestStops": false,
+      "departure": "2026-12-31T04:45:00",
+      "arrival": "2026-12-31T12:15:00",
+      "timeDeltaInDays": 0,
+      "carriers": {
+       "marketing": [
+        {
+         "id": -32213,
+         "alternateId": "49",
+         "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/49.png",
+         "name": "IndiGo"
+        }
+       ],
+       "operationType": "fully_operated"
+      },
+      "segments": [
+       {
+        "id": "10002-10075-2612310445-2612310640--32213",
+        "origin": {
+         "entityId": "95673351",
+         "flightPlaceId": "BLR",
+         "displayCode": "BLR",
+         "parent": {
+          "entityId": "27539471",
+          "flightPlaceId": "IBLR",
+          "displayCode": "BLR",
+          "name": "Bengaluru",
+          "type": "City"
+         },
+         "name": "Bengaluru",
+         "type": "Airport",
+         "country": "India"
+        },
+        "destination": {
+         "entityId": "95673320",
+         "flightPlaceId": "BOM",
+         "displayCode": "BOM",
+         "parent": {
+          "entityId": "27539520",
+          "flightPlaceId": "IBOM",
+          "displayCode": "BOM",
+          "name": "Mumbai",
+          "type": "City"
+         },
+         "name": "Mumbai",
+         "type": "Airport",
+         "country": "India"
+        },
+        "departure": "2026-12-31T04:45:00",
+        "arrival": "2026-12-31T06:40:00",
+        "durationInMinutes": 115,
+        "flightNumber": "5089",
+        "marketingCarrier": {
+         "id": -32213,
+         "name": "IndiGo",
+         "alternateId": "49",
+         "allianceId": 0,
+         "displayCode": "6E"
+        },
+        "operatingCarrier": {
+         "id": -32213,
+         "name": "IndiGo",
+         "alternateId": "49",
+         "allianceId": 0,
+         "displayCode": "6E"
+        },
+        "transport": {
+         "mode": "TRANSPORT_MODE_FLIGHT"
+        }
+       },
+       {
+        "id": "10075-12027-2612311020-2612311215--32213",
+        "origin": {
+         "entityId": "95673320",
+         "flightPlaceId": "BOM",
+         "displayCode": "BOM",
+         "parent": {
+          "entityId": "27539520",
+          "flightPlaceId": "IBOM",
+          "displayCode": "BOM",
+          "name": "Mumbai",
+          "type": "City"
+         },
+         "name": "Mumbai",
+         "type": "Airport",
+         "country": "India"
+        },
+        "destination": {
+         "entityId": "128668080",
+         "flightPlaceId": "GWL",
+         "displayCode": "GWL",
+         "parent": {
+          "entityId": "27541965",
+          "flightPlaceId": "IGWL",
+          "displayCode": "GWL",
+          "name": "Gwalior",
+          "type": "City"
+         },
+         "name": "Gwalior",
+         "type": "Airport",
+         "country": "India"
+        },
+        "departure": "2026-12-31T10:20:00",
+        "arrival": "2026-12-31T12:15:00",
+        "durationInMinutes": 115,
+        "flightNumber": "6069",
+        "marketingCarrier": {
+         "id": -32213,
+         "name": "IndiGo",
+         "alternateId": "49",
+         "allianceId": 0,
+         "displayCode": "6E"
+        },
+        "operatingCarrier": {
+         "id": -32213,
+         "name": "IndiGo",
+         "alternateId": "49",
+         "allianceId": 0,
+         "displayCode": "6E"
+        },
+        "transport": {
+         "mode": "TRANSPORT_MODE_FLIGHT"
+        }
+       }
+      ]
+     }
+    ],
+    "isSelfTransfer": false,
+    "isProtectedSelfTransfer": false,
+    "farePolicy": {
+     "isChangeAllowed": false,
+     "isPartiallyChangeable": false,
+     "isCancellationAllowed": false,
+     "isPartiallyRefundable": false
+    },
+    "emissions": {
+     "emissionsKg": 144.216,
+     "emissionsDeltaPercentage": 26.997658,
+     "typicalEmissionsKg": 113.558,
+     "emissionsDeltaKg": 30.658005,
+     "emissionsLevel": "higher"
+    },
+    "fareAttributes": {},
+    "tags": [
+     "third_cheapest"
+    ],
+    "isMashUp": false,
+    "hasFlexibleOptions": false,
+    "score": 0.346638
+   },
+   {
+    "id": "10002-2612310100--32213-1-12027-2612311215",
+    "token": "H4sIAAAAAAAA_-OazcjlxcXFxWFpamZubGxqKARnGxlIcXK84hfgkZBXYFTihjGZNMy12HSNjYwMjY2gtBWLmbGxiQOjFwOXLxeSfiFuLk5DIwszMwsDCwMpuAlcGiII43g0-LEYZ2BmCTIOADiMrWqeAAAA",
+    "price": {
+     "raw": 10467.27,
+     "formatted": "₹10,468",
+     "pricingOptionId": "QBikdFIv-d-t"
+    },
+    "legs": [
+     {
+      "id": "10002-2612310100--32213-1-12027-2612311215",
+      "origin": {
+       "id": "BLR",
+       "entityId": "95673351",
+       "name": "Bengaluru",
+       "displayCode": "BLR",
+       "city": "Bengaluru",
+       "country": "India",
+       "isHighlighted": false
+      },
+      "destination": {
+       "id": "GWL",
+       "entityId": "128668080",
+       "name": "Gwalior",
+       "displayCode": "GWL",
+       "city": "Gwalior",
+       "country": "India",
+       "isHighlighted": false
+      },
+      "durationInMinutes": 675,
+      "stopCount": 1,
+      "isSmallestStops": false,
+      "departure": "2026-12-31T01:00:00",
+      "arrival": "2026-12-31T12:15:00",
+      "timeDeltaInDays": 0,
+      "carriers": {
+       "marketing": [
+        {
+         "id": -32213,
+         "alternateId": "49",
+         "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/49.png",
+         "name": "IndiGo"
+        }
+       ],
+       "operationType": "fully_operated"
+      },
+      "segments": [
+       {
+        "id": "10002-10075-2612310100-2612310255--32213",
+        "origin": {
+         "entityId": "95673351",
+         "flightPlaceId": "BLR",
+         "displayCode": "BLR",
+         "parent": {
+          "entityId": "27539471",
+          "flightPlaceId": "IBLR",
+          "displayCode": "BLR",
+          "name": "Bengaluru",
+          "type": "City"
+         },
+         "name": "Bengaluru",
+         "type": "Airport",
+         "country": "India"
+        },
+        "destination": {
+         "entityId": "95673320",
+         "flightPlaceId": "BOM",
+         "displayCode": "BOM",
+         "parent": {
+          "entityId": "27539520",
+          "flightPlaceId": "IBOM",
+          "displayCode": "BOM",
+          "name": "Mumbai",
+          "type": "City"
+         },
+         "name": "Mumbai",
+         "type": "Airport",
+         "country": "India"
+        },
+        "departure": "2026-12-31T01:00:00",
+        "arrival": "2026-12-31T02:55:00",
+        "durationInMinutes": 115,
+        "flightNumber": "6334",
+        "marketingCarrier": {
+         "id": -32213,
+         "name": "IndiGo",
+         "alternateId": "49",
+         "allianceId": 0,
+         "displayCode": "6E"
+        },
+        "operatingCarrier": {
+         "id": -32213,
+         "name": "IndiGo",
+         "alternateId": "49",
+         "allianceId": 0,
+         "displayCode": "6E"
+        },
+        "transport": {
+         "mode": "TRANSPORT_MODE_FLIGHT"
+        }
+       },
+       {
+        "id": "10075-12027-2612311020-2612311215--32213",
+        "origin": {
+         "entityId": "95673320",
+         "flightPlaceId": "BOM",
+         "displayCode": "BOM",
+         "parent": {
+          "entityId": "27539520",
+          "flightPlaceId": "IBOM",
+          "displayCode": "BOM",
+          "name": "Mumbai",
+          "type": "City"
+         },
+         "name": "Mumbai",
+         "type": "Airport",
+         "country": "India"
+        },
+        "destination": {
+         "entityId": "128668080",
+         "flightPlaceId": "GWL",
+         "displayCode": "GWL",
+         "parent": {
+          "entityId": "27541965",
+          "flightPlaceId": "IGWL",
+          "displayCode": "GWL",
+          "name": "Gwalior",
+          "type": "City"
+         },
+         "name": "Gwalior",
+         "type": "Airport",
+         "country": "India"
+        },
+        "departure": "2026-12-31T10:20:00",
+        "arrival": "2026-12-31T12:15:00",
+        "durationInMinutes": 115,
+        "flightNumber": "6069",
+        "marketingCarrier": {
+         "id": -32213,
+         "name": "IndiGo",
+         "alternateId": "49",
+         "allianceId": 0,
+         "displayCode": "6E"
+        },
+        "operatingCarrier": {
+         "id": -32213,
+         "name": "IndiGo",
+         "alternateId": "49",
+         "allianceId": 0,
+         "displayCode": "6E"
+        },
+        "transport": {
+         "mode": "TRANSPORT_MODE_FLIGHT"
+        }
+       }
+      ]
+     }
+    ],
+    "isSelfTransfer": false,
+    "isProtectedSelfTransfer": false,
+    "farePolicy": {
+     "isChangeAllowed": false,
+     "isPartiallyChangeable": false,
+     "isCancellationAllowed": false,
+     "isPartiallyRefundable": false
+    },
+    "emissions": {
+     "emissionsKg": 144.216,
+     "emissionsDeltaPercentage": 26.997658,
+     "typicalEmissionsKg": 113.558,
+     "emissionsDeltaKg": 30.658005,
+     "emissionsLevel": "higher"
+    },
+    "fareAttributes": {},
+    "isMashUp": false,
+    "hasFlexibleOptions": false,
+    "score": 0.296459
+   },
+   {
+    "id": "10002-2612310315--32213-1-12027-2612311215",
+    "token": "H4sIAAAAAAAA_-Oay8jlw8XFxWFpamZubGxqKARnGxlIcXO84hfgkZBXYNbgV4JzWDVYtdh0jY2MDI2NoLQVi6mRgakDoxcDly8XkglC3FychkYWZmYWBhZIxnFpiCCM49HgxzTOzMDMEmQcAOOwCkygAAAA",
+    "price": {
+     "raw": 10158.26,
+     "formatted": "₹10,159",
+     "pricingOptionId": "bKNmV6Epocp3"
+    },
+    "legs": [
+     {
+      "id": "10002-2612310315--32213-1-12027-2612311215",
+      "origin": {
+       "id": "BLR",
+       "entityId": "95673351",
+       "name": "Bengaluru",
+       "displayCode": "BLR",
+       "city": "Bengaluru",
+       "country": "India",
+       "isHighlighted": false
+      },
+      "destination": {
+       "id": "GWL",
+       "entityId": "128668080",
+       "name": "Gwalior",
+       "displayCode": "GWL",
+       "city": "Gwalior",
+       "country": "India",
+       "isHighlighted": false
+      },
+      "durationInMinutes": 540,
+      "stopCount": 1,
+      "isSmallestStops": false,
+      "departure": "2026-12-31T03:15:00",
+      "arrival": "2026-12-31T12:15:00",
+      "timeDeltaInDays": 0,
+      "carriers": {
+       "marketing": [
+        {
+         "id": -32213,
+         "alternateId": "49",
+         "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/49.png",
+         "name": "IndiGo"
+        }
+       ],
+       "operationType": "fully_operated"
+      },
+      "segments": [
+       {
+        "id": "10002-10075-2612310315-2612310505--32213",
+        "origin": {
+         "entityId": "95673351",
+         "flightPlaceId": "BLR",
+         "displayCode": "BLR",
+         "parent": {
+          "entityId": "27539471",
+          "flightPlaceId": "IBLR",
+          "displayCode": "BLR",
+          "name": "Bengaluru",
+          "type": "City"
+         },
+         "name": "Bengaluru",
+         "type": "Airport",
+         "country": "India"
+        },
+        "destination": {
+         "entityId": "95673320",
+         "flightPlaceId": "BOM",
+         "displayCode": "BOM",
+         "parent": {
+          "entityId": "27539520",
+          "flightPlaceId": "IBOM",
+          "displayCode": "BOM",
+          "name": "Mumbai",
+          "type": "City"
+         },
+         "name": "Mumbai",
+         "type": "Airport",
+         "country": "India"
+        },
+        "departure": "2026-12-31T03:15:00",
+        "arrival": "2026-12-31T05:05:00",
+        "durationInMinutes": 110,
+        "flightNumber": "5205",
+        "marketingCarrier": {
+         "id": -32213,
+         "name": "IndiGo",
+         "alternateId": "49",
+         "allianceId": 0,
+         "displayCode": "6E"
+        },
+        "operatingCarrier": {
+         "id": -32213,
+         "name": "IndiGo",
+         "alternateId": "49",
+         "allianceId": 0,
+         "displayCode": "6E"
+        },
+        "transport": {
+         "mode": "TRANSPORT_MODE_FLIGHT"
+        }
+       },
+       {
+        "id": "10075-12027-2612311020-2612311215--32213",
+        "origin": {
+         "entityId": "95673320",
+         "flightPlaceId": "BOM",
+         "displayCode": "BOM",
+         "parent": {
+          "entityId": "27539520",
+          "flightPlaceId": "IBOM",
+          "displayCode": "BOM",
+          "name": "Mumbai",
+          "type": "City"
+         },
+         "name": "Mumbai",
+         "type": "Airport",
+         "country": "India"
+        },
+        "destination": {
+         "entityId": "128668080",
+         "flightPlaceId": "GWL",
+         "displayCode": "GWL",
+         "parent": {
+          "entityId": "27541965",
+          "flightPlaceId": "IGWL",
+          "displayCode": "GWL",
+          "name": "Gwalior",
+          "type": "City"
+         },
+         "name": "Gwalior",
+         "type": "Airport",
+         "country": "India"
+        },
+        "departure": "2026-12-31T10:20:00",
+        "arrival": "2026-12-31T12:15:00",
+        "durationInMinutes": 115,
+        "flightNumber": "6069",
+        "marketingCarrier": {
+         "id": -32213,
+         "name": "IndiGo",
+         "alternateId": "49",
+         "allianceId": 0,
+         "displayCode": "6E"
+        },
+        "operatingCarrier": {
+         "id": -32213,
+         "name": "IndiGo",
+         "alternateId": "49",
+         "allianceId": 0,
+         "displayCode": "6E"
+        },
+        "transport": {
+         "mode": "TRANSPORT_MODE_FLIGHT"
+        }
+       }
+      ]
+     }
+    ],
+    "isSelfTransfer": false,
+    "isProtectedSelfTransfer": false,
+    "farePolicy": {
+     "isChangeAllowed": false,
+     "isPartiallyChangeable": false,
+     "isCancellationAllowed": false,
+     "isPartiallyRefundable": false
+    },
+    "emissions": {
+     "emissionsKg": 144.216,
+     "emissionsDeltaPercentage": 26.997658,
+     "typicalEmissionsKg": 113.558,
+     "emissionsDeltaKg": 30.658005,
+     "emissionsLevel": "higher"
+    },
+    "fareAttributes": {},
+    "isMashUp": false,
+    "hasFlexibleOptions": false,
+    "score": 0.275737
+   },
+   {
+    "id": "10002-2612310650--32213-1-12027-2612311215",
+    "token": "H4sIAAAAAAAA_-Oay8jlw8XFxWFpamZubGxqKARnGxlIcXO84hfgkZBXYNMwUoJzODTMtdh0jY2MDI2NoLQVi6mRoZkDoxcDly8XkglC3FychkYWZmYWBhZIxnFpiCCM49HgxzTOzMDMEmQcAG6CZj2gAAAA",
+    "price": {
+     "raw": 15297,
+     "formatted": "₹15,297",
+     "pricingOptionId": "hkpPC30dT8Os"
+    },
+    "legs": [
+     {
+      "id": "10002-2612310650--32213-1-12027-2612311215",
+      "origin": {
+       "id": "BLR",
+       "entityId": "95673351",
+       "name": "Bengaluru",
+       "displayCode": "BLR",
+       "city": "Bengaluru",
+       "country": "India",
+       "isHighlighted": false
+      },
+      "destination": {
+       "id": "GWL",
+       "entityId": "128668080",
+       "name": "Gwalior",
+       "displayCode": "GWL",
+       "city": "Gwalior",
+       "country": "India",
+       "isHighlighted": false
+      },
+      "durationInMinutes": 325,
+      "stopCount": 1,
+      "isSmallestStops": false,
+      "departure": "2026-12-31T06:50:00",
+      "arrival": "2026-12-31T12:15:00",
+      "timeDeltaInDays": 0,
+      "carriers": {
+       "marketing": [
+        {
+         "id": -32213,
+         "alternateId": "49",
+         "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/49.png",
+         "name": "IndiGo"
+        }
+       ],
+       "operationType": "fully_operated"
+      },
+      "segments": [
+       {
+        "id": "10002-10075-2612310650-2612310855--32213",
+        "origin": {
+         "entityId": "95673351",
+         "flightPlaceId": "BLR",
+         "displayCode": "BLR",
+         "parent": {
+          "entityId": "27539471",
+          "flightPlaceId": "IBLR",
+          "displayCode": "BLR",
+          "name": "Bengaluru",
+          "type": "City"
+         },
+         "name": "Bengaluru",
+         "type": "Airport",
+         "country": "India"
+        },
+        "destination": {
+         "entityId": "95673320",
+         "flightPlaceId": "BOM",
+         "displayCode": "BOM",
+         "parent": {
+          "entityId": "27539520",
+          "flightPlaceId": "IBOM",
+          "displayCode": "BOM",
+          "name": "Mumbai",
+          "type": "City"
+         },
+         "name": "Mumbai",
+         "type": "Airport",
+         "country": "India"
+        },
+        "departure": "2026-12-31T06:50:00",
+        "arrival": "2026-12-31T08:55:00",
+        "durationInMinutes": 125,
+        "flightNumber": "5216",
+        "marketingCarrier": {
+         "id": -32213,
+         "name": "IndiGo",
+         "alternateId": "49",
+         "allianceId": 0,
+         "displayCode": "6E"
+        },
+        "operatingCarrier": {
+         "id": -32213,
+         "name": "IndiGo",
+         "alternateId": "49",
+         "allianceId": 0,
+         "displayCode": "6E"
+        },
+        "transport": {
+         "mode": "TRANSPORT_MODE_FLIGHT"
+        }
+       },
+       {
+        "id": "10075-12027-2612311020-2612311215--32213",
+        "origin": {
+         "entityId": "95673320",
+         "flightPlaceId": "BOM",
+         "displayCode": "BOM",
+         "parent": {
+          "entityId": "27539520",
+          "flightPlaceId": "IBOM",
+          "displayCode": "BOM",
+          "name": "Mumbai",
+          "type": "City"
+         },
+         "name": "Mumbai",
+         "type": "Airport",
+         "country": "India"
+        },
+        "destination": {
+         "entityId": "128668080",
+         "flightPlaceId": "GWL",
+         "displayCode": "GWL",
+         "parent": {
+          "entityId": "27541965",
+          "flightPlaceId": "IGWL",
+          "displayCode": "GWL",
+          "name": "Gwalior",
+          "type": "City"
+         },
+         "name": "Gwalior",
+         "type": "Airport",
+         "country": "India"
+        },
+        "departure": "2026-12-31T10:20:00",
+        "arrival": "2026-12-31T12:15:00",
+        "durationInMinutes": 115,
+        "flightNumber": "6069",
+        "marketingCarrier": {
+         "id": -32213,
+         "name": "IndiGo",
+         "alternateId": "49",
+         "allianceId": 0,
+         "displayCode": "6E"
+        },
+        "operatingCarrier": {
+         "id": -32213,
+         "name": "IndiGo",
+         "alternateId": "49",
+         "allianceId": 0,
+         "displayCode": "6E"
+        },
+        "transport": {
+         "mode": "TRANSPORT_MODE_FLIGHT"
+        }
+       }
+      ]
+     }
+    ],
+    "isSelfTransfer": false,
+    "isProtectedSelfTransfer": true,
+    "farePolicy": {
+     "isChangeAllowed": false,
+     "isPartiallyChangeable": false,
+     "isCancellationAllowed": false,
+     "isPartiallyRefundable": false
+    },
+    "emissions": {
+     "emissionsKg": 144.216,
+     "emissionsDeltaPercentage": 26.997658,
+     "typicalEmissionsKg": 113.558,
+     "emissionsDeltaKg": 30.658005,
+     "emissionsLevel": "higher"
+    },
+    "fareAttributes": {},
+    "isMashUp": false,
+    "hasFlexibleOptions": false,
+    "score": 0.239714
+   },
+   {
+    "id": "10002-2612310645--30643,-32213-1-12027-2612311215",
+    "token": "H4sIAAAAAAAA_-Oay8jlw8XFxWFpamZubGxqKARnGxlIcXO84hfgkZBXYNPQVYJzODQ0tNh0jQ3MTIyNoLQVi6GhiYEDoxcDly8XkglC3FychkYWZmYWBhZIxnFpiCCM49HgBxlnZGQINg5EW7GYGZhZgowDAN5coJegAAAA",
+    "price": {
+     "raw": 13391,
+     "formatted": "₹13,391",
+     "pricingOptionId": "f_idEUK-wg2h"
+    },
+    "legs": [
+     {
+      "id": "10002-2612310645--30643,-32213-1-12027-2612311215",
+      "origin": {
+       "id": "BLR",
+       "entityId": "95673351",
+       "name": "Bengaluru",
+       "displayCode": "BLR",
+       "city": "Bengaluru",
+       "country": "India",
+       "isHighlighted": false
+      },
+      "destination": {
+       "id": "GWL",
+       "entityId": "128668080",
+       "name": "Gwalior",
+       "displayCode": "GWL",
+       "city": "Gwalior",
+       "country": "India",
+       "isHighlighted": false
+      },
+      "durationInMinutes": 330,
+      "stopCount": 1,
+      "isSmallestStops": false,
+      "departure": "2026-12-31T06:45:00",
+      "arrival": "2026-12-31T12:15:00",
+      "timeDeltaInDays": 0,
+      "carriers": {
+       "marketing": [
+        {
+         "id": -30643,
+         "alternateId": "C)",
+         "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/C%29.png",
+         "name": "Akasa Air"
+        },
+        {
+         "id": -32213,
+         "alternateId": "49",
+         "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/49.png",
+         "name": "IndiGo"
+        }
+       ],
+       "operationType": "fully_operated"
+      },
+      "segments": [
+       {
+        "id": "10002-10075-2612310645-2612310840--30643",
+        "origin": {
+         "entityId": "95673351",
+         "flightPlaceId": "BLR",
+         "displayCode": "BLR",
+         "parent": {
+          "entityId": "27539471",
+          "flightPlaceId": "IBLR",
+          "displayCode": "BLR",
+          "name": "Bengaluru",
+          "type": "City"
+         },
+         "name": "Bengaluru",
+         "type": "Airport",
+         "country": "India"
+        },
+        "destination": {
+         "entityId": "95673320",
+         "flightPlaceId": "BOM",
+         "displayCode": "BOM",
+         "parent": {
+          "entityId": "27539520",
+          "flightPlaceId": "IBOM",
+          "displayCode": "BOM",
+          "name": "Mumbai",
+          "type": "City"
+         },
+         "name": "Mumbai",
+         "type": "Airport",
+         "country": "India"
+        },
+        "departure": "2026-12-31T06:45:00",
+        "arrival": "2026-12-31T08:40:00",
+        "durationInMinutes": 115,
+        "flightNumber": "1140",
+        "marketingCarrier": {
+         "id": -30643,
+         "name": "Akasa Air",
+         "alternateId": "C)",
+         "allianceId": 0,
+         "displayCode": "QP"
+        },
+        "operatingCarrier": {
+         "id": -30643,
+         "name": "Akasa Air",
+         "alternateId": "C)",
+         "allianceId": 0,
+         "displayCode": "QP"
+        },
+        "transport": {
+         "mode": "TRANSPORT_MODE_FLIGHT"
+        }
+       },
+       {
+        "id": "10075-12027-2612311020-2612311215--32213",
+        "origin": {
+         "entityId": "95673320",
+         "flightPlaceId": "BOM",
+         "displayCode": "BOM",
+         "parent": {
+          "entityId": "27539520",
+          "flightPlaceId": "IBOM",
+          "displayCode": "BOM",
+          "name": "Mumbai",
+          "type": "City"
+         },
+         "name": "Mumbai",
+         "type": "Airport",
+         "country": "India"
+        },
+        "destination": {
+         "entityId": "128668080",
+         "flightPlaceId": "GWL",
+         "displayCode": "GWL",
+         "parent": {
+          "entityId": "27541965",
+          "flightPlaceId": "IGWL",
+          "displayCode": "GWL",
+          "name": "Gwalior",
+          "type": "City"
+         },
+         "name": "Gwalior",
+         "type": "Airport",
+         "country": "India"
+        },
+        "departure": "2026-12-31T10:20:00",
+        "arrival": "2026-12-31T12:15:00",
+        "durationInMinutes": 115,
+        "flightNumber": "6069",
+        "marketingCarrier": {
+         "id": -32213,
+         "name": "IndiGo",
+         "alternateId": "49",
+         "allianceId": 0,
+         "displayCode": "6E"
+        },
+        "operatingCarrier": {
+         "id": -32213,
+         "name": "IndiGo",
+         "alternateId": "49",
+         "allianceId": 0,
+         "displayCode": "6E"
+        },
+        "transport": {
+         "mode": "TRANSPORT_MODE_FLIGHT"
+        }
+       }
+      ]
+     }
+    ],
+    "isSelfTransfer": false,
+    "isProtectedSelfTransfer": true,
+    "farePolicy": {
+     "isChangeAllowed": false,
+     "isPartiallyChangeable": false,
+     "isCancellationAllowed": false,
+     "isPartiallyRefundable": false
+    },
+    "emissions": {
+     "emissionsKg": 144.633,
+     "emissionsDeltaPercentage": 27.36487,
+     "typicalEmissionsKg": 113.558,
+     "emissionsDeltaKg": 31.074997,
+     "emissionsLevel": "higher"
+    },
+    "fareAttributes": {},
+    "isMashUp": false,
+    "hasFlexibleOptions": false,
+    "score": 0.23138
+   },
+   {
+    "id": "10002-2612312330--32213-1-12027-2701011215",
+    "token": "H4sIAAAAAAAA_-Oay8jlw8XFxWFpamZubGxqKARnGxlIcXO84hfgkZBXENeQU-LmeM0vwCjBqMCoIafFpmtsZGRobASlrVjMDC0sHRi9GLh8uZBMEOLm4jQ0sjAzszCwABkHNYFLQwRhHI8GPxbjDMzAxgEAypDlNKAAAAA=",
+    "price": {
+     "raw": 14158,
+     "formatted": "₹14,158",
+     "pricingOptionId": "pe1CLty4xu13"
+    },
+    "legs": [
+     {
+      "id": "10002-2612312330--32213-1-12027-2701011215",
+      "origin": {
+       "id": "BLR",
+       "entityId": "95673351",
+       "name": "Bengaluru",
+       "displayCode": "BLR",
+       "city": "Bengaluru",
+       "country": "India",
+       "isHighlighted": false
+      },
+      "destination": {
+       "id": "GWL",
+       "entityId": "128668080",
+       "name": "Gwalior",
+       "displayCode": "GWL",
+       "city": "Gwalior",
+       "country": "India",
+       "isHighlighted": false
+      },
+      "durationInMinutes": 765,
+      "stopCount": 1,
+      "isSmallestStops": false,
+      "departure": "2026-12-31T23:30:00",
+      "arrival": "2027-01-01T12:15:00",
+      "timeDeltaInDays": 1,
+      "carriers": {
+       "marketing": [
+        {
+         "id": -32213,
+         "alternateId": "49",
+         "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/49.png",
+         "name": "IndiGo"
+        }
+       ],
+       "operationType": "fully_operated"
+      },
+      "segments": [
+       {
+        "id": "10002-10075-2612312330-2701010130--32213",
+        "origin": {
+         "entityId": "95673351",
+         "flightPlaceId": "BLR",
+         "displayCode": "BLR",
+         "parent": {
+          "entityId": "27539471",
+          "flightPlaceId": "IBLR",
+          "displayCode": "BLR",
+          "name": "Bengaluru",
+          "type": "City"
+         },
+         "name": "Bengaluru",
+         "type": "Airport",
+         "country": "India"
+        },
+        "destination": {
+         "entityId": "95673320",
+         "flightPlaceId": "BOM",
+         "displayCode": "BOM",
+         "parent": {
+          "entityId": "27539520",
+          "flightPlaceId": "IBOM",
+          "displayCode": "BOM",
+          "name": "Mumbai",
+          "type": "City"
+         },
+         "name": "Mumbai",
+         "type": "Airport",
+         "country": "India"
+        },
+        "departure": "2026-12-31T23:30:00",
+        "arrival": "2027-01-01T01:30:00",
+        "durationInMinutes": 120,
+        "flightNumber": "6189",
+        "marketingCarrier": {
+         "id": -32213,
+         "name": "IndiGo",
+         "alternateId": "49",
+         "allianceId": 0,
+         "displayCode": "6E"
+        },
+        "operatingCarrier": {
+         "id": -32213,
+         "name": "IndiGo",
+         "alternateId": "49",
+         "allianceId": 0,
+         "displayCode": "6E"
+        },
+        "transport": {
+         "mode": "TRANSPORT_MODE_FLIGHT"
+        }
+       },
+       {
+        "id": "10075-12027-2701011020-2701011215--32213",
+        "origin": {
+         "entityId": "95673320",
+         "flightPlaceId": "BOM",
+         "displayCode": "BOM",
+         "parent": {
+          "entityId": "27539520",
+          "flightPlaceId": "IBOM",
+          "displayCode": "BOM",
+          "name": "Mumbai",
+          "type": "City"
+         },
+         "name": "Mumbai",
+         "type": "Airport",
+         "country": "India"
+        },
+        "destination": {
+         "entityId": "128668080",
+         "flightPlaceId": "GWL",
+         "displayCode": "GWL",
+         "parent": {
+          "entityId": "27541965",
+          "flightPlaceId": "IGWL",
+          "displayCode": "GWL",
+          "name": "Gwalior",
+          "type": "City"
+         },
+         "name": "Gwalior",
+         "type": "Airport",
+         "country": "India"
+        },
+        "departure": "2027-01-01T10:20:00",
+        "arrival": "2027-01-01T12:15:00",
+        "durationInMinutes": 115,
+        "flightNumber": "6069",
+        "marketingCarrier": {
+         "id": -32213,
+         "name": "IndiGo",
+         "alternateId": "49",
+         "allianceId": 0,
+         "displayCode": "6E"
+        },
+        "operatingCarrier": {
+         "id": -32213,
+         "name": "IndiGo",
+         "alternateId": "49",
+         "allianceId": 0,
+         "displayCode": "6E"
+        },
+        "transport": {
+         "mode": "TRANSPORT_MODE_FLIGHT"
+        }
+       }
+      ]
+     }
+    ],
+    "isSelfTransfer": false,
+    "isProtectedSelfTransfer": true,
+    "farePolicy": {
+     "isChangeAllowed": false,
+     "isPartiallyChangeable": false,
+     "isCancellationAllowed": false,
+     "isPartiallyRefundable": false
+    },
+    "emissions": {
+     "emissionsKg": 143.919,
+     "emissionsDeltaPercentage": 26.736116,
+     "typicalEmissionsKg": 113.558,
+     "emissionsDeltaKg": 30.361008,
+     "emissionsLevel": "higher"
+    },
+    "fareAttributes": {},
+    "isMashUp": false,
+    "hasFlexibleOptions": false,
+    "score": 0.221928
+   }
+  ],
+  "filterStats": {
+   "duration": {
+    "min": 160,
+    "max": 765,
+    "multiCityMin": 160,
+    "multiCityMax": 765
+   },
+   "total": 9,
+   "hasCityOpenJaw": false,
+   "multipleCarriers": {
+    "minPrice": "₹13,391",
+    "rawMinPrice": null
+   },
+   "airports": [
+    {
+     "city": "Bengaluru",
+     "airports": [
+      {
+       "id": "BLR",
+       "entityId": "95673351",
+       "name": "Bengaluru"
+      }
+     ]
+    },
+    {
+     "city": "Gwalior",
+     "airports": [
+      {
+       "id": "GWL",
+       "entityId": "128668080",
+       "name": "Gwalior"
+      }
+     ]
+    }
+   ],
+   "carriers": [
+    {
+     "id": -32672,
+     "alternateId": "AI",
+     "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/AI.png",
+     "name": "Air India",
+     "minPrice": "₹9,561",
+     "allianceId": -31999
+    },
+    {
+     "id": -32671,
+     "alternateId": "IX",
+     "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/IX.png",
+     "name": "Air India Express",
+     "minPrice": "₹8,878",
+     "allianceId": 0
+    },
+    {
+     "id": -30643,
+     "alternateId": "C)",
+     "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/C%29.png",
+     "name": "Akasa Air",
+     "allianceId": 0
+    },
+    {
+     "id": -32213,
+     "alternateId": "49",
+     "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/49.png",
+     "name": "IndiGo",
+     "minPrice": "₹10,159",
+     "allianceId": 0
+    }
+   ],
+   "stopPrices": {
+    "direct": {
+     "isPresent": true,
+     "formattedPrice": "₹8,878",
+     "rawPrice": 8878
+    },
+    "one": {
+     "isPresent": true,
+     "formattedPrice": "₹10,159",
+     "rawPrice": 10159
+    },
+    "twoOrMore": {
+     "isPresent": false
+    }
+   },
+   "alliances": [
+    {
+     "id": -31999,
+     "name": "Star Alliance"
+    }
+   ],
+   "layoverAirports": [
+    {
+     "id": "BOM",
+     "entityId": "95673320",
+     "name": "Mumbai",
+     "minPrice": {
+      "raw": 10158.26,
+      "formatted": "₹10,159",
+      "pricingOptionId": "bKNmV6Epocp3"
+     }
+    }
+   ],
+   "layoverDuration": {
+    "min": 75,
+    "max": 530
+   }
+  }
+ }
+}

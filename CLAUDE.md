@@ -18,6 +18,7 @@ Read `docs/DESIGN.md` before changing behaviour. If a change contradicts a decis
 ## Layout
 - `app/models.py`: tables. `app/providers/`: `FlightProvider` interface + implementations
 - `app/scheduler.py`: when to check. `app/worker.py`: check one route
+- `app/fallback.py` + `app/providers/airscraper.py`: second data source, used only when the primary has no usable fare; paced to its tiny quota
 - `app/alerts.py`: rule evaluation (outbox). `app/dispatcher.py`: send pending alerts
 - `app/api.py`: HTTP endpoints
 

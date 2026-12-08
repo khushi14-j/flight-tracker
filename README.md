@@ -12,6 +12,7 @@ Watch flight routes and get alerted when prices drop. It's built to work within 
 - **Outbox alerts**: no lost alerts; at-least-once delivery; no spam (re-alerts only on a new low).
 - **Plausibility checks**: provider glitches ("₹1 flight") never reach users.
 - **Pluggable providers** behind a `FlightProvider` interface.
+- **Fallback data source**: when Google lists a flight without a fare, a Skyscanner-based API fills the gap, paced to fit a 20-request/month quota.
 
 ## Run locally
 ```bash
@@ -35,7 +36,7 @@ curl -X POST localhost:8000/watches -H 'content-type: application/json' \
 ## Deployment (free)
 - Hourly worker on **GitHub Actions** (`.github/workflows/check-prices.yml`); tests run on every push.
 - **Neon** serverless Postgres; schema managed by **Alembic**.
-- Repository secrets: `DATABASE_URL`, `SERPAPI_API_KEY`, `TELEGRAM_BOT_TOKEN`.
+- Repository secrets: `DATABASE_URL`, `SERPAPI_API_KEY`, `TELEGRAM_BOT_TOKEN`, and optionally `RAPIDAPI_KEY` (fallback).
 
 Manage watches against any database:
 ```bash

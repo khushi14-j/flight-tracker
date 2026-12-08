@@ -8,7 +8,9 @@ import logging
 import time
 
 from app import budget
+from app import config
 from app.db import SessionLocal, init_db
+from app.fallback import airscraper_fallback
 from app.dispatcher import dispatch_pending
 from app.notifiers import get_notifier
 from app.providers import get_provider
@@ -32,9 +34,13 @@ def main() -> None:
     init_db()
     provider = get_provider()
     notifier = get_notifier()
+    fallback = (
+        airscraper_fallback(config.RAPIDAPI_KEY, config.AIRSCRAPER_MONTHLY_BUDGET) if config.RAPIDAPI_KEY else None
+    )
+    log.info("fallback provider: %s", fallback.name if fallback else "none")
 
     while True:
-        checked = run_once(SessionLocal, provider)
+        checked = run_once(SessionLocal, provider, fallback=fallback)
         sent = dispatch_pending(SessionLocal, notifier)
         with SessionLocal() as s:
             used = budget.usage(s, provider.name, utcnow())

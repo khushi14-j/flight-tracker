@@ -45,6 +45,21 @@ dispatcher ─► send pending alerts → mark sent / retry / failed
 | **Plausibility check** before storing (price > 0, not <10% or >10x the recent median) | A parsing bug showing "₹1" must not alert anyone | A real extreme fare could be dropped (rare; logged) |
 | Exponential backoff per route on provider failure | Failing calls don't burn the budget or hammer the API | Delayed data during outages |
 
+## Fallback data source
+Google Flights lists some flights **without a fare**. Real case: Air India Express IX 2361 BLR→GWL showed up
+with no price, while Skyscanner priced it at ₹8,878. So a second provider (Air Scraper on RapidAPI,
+Skyscanner data) is asked **only when the primary has no usable fare** for a route.
+
+| Decision | Why | Cost |
+|---|---|---|
+| Fallback only on a gap, never in parallel | Its free plan is 20 requests/month vs 250 for SerpApi | Misses cases where Google has *a* fare but not the cheapest one |
+| **Budget pacing**: gap between fallback calls = time left in month ÷ requests left (min 24h) | Spreads a tiny quota evenly instead of burning it in the first days | At most about one fallback check per route per day |
+| Airport IDs cached in `place_ids` | Each lookup costs a request; looking up on every check would triple the cost | One-time lookup per airport |
+| Accept `incomplete` search results | Follow-up polling calls would cost more quota | May miss some itineraries |
+| `price_points.provider` records the source | Prices from different sources can differ; history stays explainable | — |
+
+Rejected: scraping airline sites (terms of service, blocking, fragile); generic "web scraper" APIs (same problem).
+
 ## Deployment
 GitHub Actions runs `python -m app.run_worker --once` every hour (`.github/workflows/check-prices.yml`) against
 Neon serverless Postgres. Each run applies migrations (a no-op when current), checks due routes, sends pending alerts, and exits.
@@ -78,6 +93,8 @@ api_usage     (id, provider, month, calls_used) UNIQUE (provider, month)
 | Garbage price | Rejected by plausibility check, logged |
 | Budget exhausted | Skip call, recheck in 6h; dashboard shows usage |
 | Two workers grab the same route | `SKIP LOCKED` (Postgres) prevents it |
+| Primary lists a flight without a fare | Paced fallback to Air Scraper (see above) |
+| Fallback quota used up | Skipped until next month; primary keeps working |
 | Notifier down | Alert stays `pending`, retried up to 5 times, then `failed` |
 | Departure date passed | Route no longer selected |
 

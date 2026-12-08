@@ -35,5 +35,7 @@ jobs:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
           SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          RAPIDAPI_KEY: ${{ secrets.RAPIDAPI_KEY }}   # optional: enables the Air Scraper fallback
+          AIRSCRAPER_MONTHLY_BUDGET: ${{ vars.AIRSCRAPER_MONTHLY_BUDGET || '20' }}
           FLIGHT_PROVIDER: serpapi
           MONTHLY_API_BUDGET: ${{ vars.MONTHLY_API_BUDGET || '250' }}

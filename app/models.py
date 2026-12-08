@@ -42,6 +42,7 @@ class RouteQuery(Base):
     next_check_at: Mapped[datetime] = mapped_column(default=utcnow, index=True)
     last_checked_at: Mapped[Optional[datetime]]
     consecutive_failures: Mapped[int] = mapped_column(default=0)
+    last_fallback_at: Mapped[Optional[datetime]]  # last time the fallback provider was asked
 
 
 class PricePoint(Base):
@@ -96,3 +97,16 @@ class ApiUsage(Base):
     provider: Mapped[str] = mapped_column(String(32))
     month: Mapped[str] = mapped_column(String(7))  # "2026-12"
     calls_used: Mapped[int] = mapped_column(default=0)
+
+
+class PlaceId(Base):
+    """Provider-specific airport IDs (e.g. Air Scraper's entityId), cached because each
+    lookup costs a request from a tiny monthly quota."""
+
+    __tablename__ = "place_ids"
+    __table_args__ = (UniqueConstraint("provider", "code", name="uq_place_provider_code"),)
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    provider: Mapped[str] = mapped_column(String(32))
+    code: Mapped[str] = mapped_column(String(3))  # IATA
+    entity_id: Mapped[str] = mapped_column(String(32))
